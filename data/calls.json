@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-11-30T15:58:20.048Z",
+ "updatedAt": "2026-12-01T22:59:06.923Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-11-30T15:55:54.530Z"
+   "fetchedAt": "2026-12-01T22:56:49.052Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 10,
-   "fetchedAt": "2026-11-30T15:55:55.279Z"
+   "fetchedAt": "2026-12-01T22:56:49.885Z"
   },
   "EU": {
    "ok": true,
-   "count": 169,
-   "fetchedAt": "2026-11-30T15:58:05.105Z"
+   "count": 163,
+   "fetchedAt": "2026-12-01T22:58:51.140Z"
   }
  },
  "calls": [
@@ -81,145 +81,6 @@
     "Energi"
    ],
    "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2026-11-D3-04",
-   "source": "EU",
-   "title": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Public authorities, industry, technology providers, energy producers and consumers profit from de-risking of cost-effective essential value chains of those renewable fuel technologies that can contribute to domestic commercial fuel production beyond 2030 customized to their needs, from improved access to better financing exploiting synergies across funding schemes, and from more effective mar…",
-   "opens": "2026-08-04",
-   "deadline": "2026-12-01",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-04",
-   "tags": [
-    "Energi",
-    "Vätgas",
-    "Bränslen",
-    "Biomassa & sameldning",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2026-11-D3-23",
-   "source": "EU",
-   "title": "Data sharing to support the training and development of AI foundation models in the energy sector",
-   "summary": "Expected Outcome: Projects are expected to contribute to all the following expected outcomes: Effective and innovative methods for gathering, sharing and using large data sets in energy applications for the purpose of training AI models while ensuring privacy and security. Advanced and - wherever possible - open-source AI foundation models to support the digitalisation of the energy system, through improved grid observability, forecasting of supply and demand, advanced storage and renewables in…",
-   "opens": "2026-08-04",
-   "deadline": "2026-12-01",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-23",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2026-11-D3-06",
-   "source": "EU",
-   "title": "Resource assessment for deep sedimentary and basement reservoirs",
-   "summary": "Expected Outcome: Deep sedimentary/basement reservoirs are usually characterized by low permeability, high drilling cost and a scarcity of data, as they are typically ignored by hydrocarbon exploration. Major exploration challenges relate to predicting deep sedimentary and basement reservoir structures and properties to identify suitable locations for reservoir-independent approaches, capable of overcoming the low permeability obstacle, such as Enhanced Geothermal Systems (EGS) or closed-loop g…",
-   "opens": "2026-08-04",
-   "deadline": "2026-12-01",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-06",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2026-11-D3-05",
-   "source": "EU",
-   "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from fully sustainable regional value chains",
-   "summary": "Expected Outcome: Fully sustainable regional bioenergy value chains and efficient conversion can play an important role in renewable efficient power and heating generation and for reaching the EU climate and energy targets and contribute to European competitiveness and energy security. Project results are expected to contribute to at all of the following expected outcomes: The demonstration of regional value chains for the use of locally to regionally sourced sustainable and cheap solid biofuel…",
-   "opens": "2026-08-04",
-   "deadline": "2026-12-01",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-05",
-   "tags": [
-    "Energi",
-    "Bränslen",
-    "Biomassa & sameldning",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2026-11-D3-14",
-   "source": "EU",
-   "title": "Improved system design for innovative PV applications (EUPI-PV Partnership)",
-   "summary": "Expected Outcome: Agrivoltaics or the co-location of agricultural activity and PV electricity production is a novel form of PV deployment which could provide farmers with diversified revenue sources and ecological benefits, while reducing land use competition, siting restrictions or adverse impacts on biodiversity and agricultural production. Optimizing system designs and business practices will help to enable simultaneous land use creating synergy for both agriculture and electricity productio…",
-   "opens": "2026-08-04",
-   "deadline": "2026-12-01",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-14",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-NEB-2026-01-REGEN-01",
-   "source": "EU",
-   "title": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Significantly higher awareness of the construction ecosystem actors about solutions that are inspired by vernacular knowledge [1] , nature-based solutions [1] , bioclimatic design and/or frugal innovation [1] . The application of the developed solutions helps to achieve and maintain the thermal comfort in buildings while significantly reducing life cycle energy use, GHG emissions and costs co…",
-   "opens": "2026-05-05",
-   "deadline": "2026-12-01",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-01",
-   "tags": [
-    "Energi",
-    "Utsläpp",
-    "Industriprocesser",
-    "Värme"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-NEB-2026-01-REGEN-02",
-   "source": "EU",
-   "title": "Advancing sustainable maintenance and repair measures for existing buildings",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Extended service life and reduced life cycle environmental impacts of existing buildings, contributing to a more sustainable [1] built environment [1] . Easier application and more frequent use of predictive maintenance in existing buildings. Scope: Prolonging the lifespan and improving the performance of existing buildings are among key strategies to decrease new construction rates, which wi…",
-   "opens": "2026-05-05",
-   "deadline": "2026-12-01",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-02",
-   "tags": [
-    "Energi",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-NEB-2026-01-PARTICIPATION-01",
-   "source": "EU",
-   "title": "Addressing homelessness through housing-led approaches aligned with the New European Bauhaus",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Housing-led approaches [1] aligned with the NEB are made available to stakeholders involved in tackling homelessness [1] . Robust evidence on NEB-aligned housing-led approaches tackling homelessness (including people temporarily hosted by acquaintances and family) to inform the development and/or update of policies and services for prevention and early intervention in the context of the green…",
-   "opens": "2026-05-05",
-   "deadline": "2026-12-01",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-01",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-24"
   },
   {
    "id": "EU:HORIZON-CL6-2023-GOVERNANCE-01-13",
@@ -450,22 +311,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP",
-   "source": "EU",
-   "title": "Coordinated preparedness testing and other preparedness actions",
-   "summary": "Expected Outcome: The types of deliverables are presented in two parts. The first part covers: Enhanced cooperation, preparedness and cybersecurity resilience in the EU; preparedness support services. Threat assessment and risk assessment services. The second part covers: Risk monitoring services Better compliance, coordinated vulnerability disclosure and monitoring Improved skills, via exercises and training courses, organisation of events, workshops. Stakeholder consultations and white papers…",
-   "opens": "2026-09-01",
-   "deadline": "2027-01-14",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
    "id": "EU:DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE",
    "source": "EU",
    "title": "Dual-use technologies",
@@ -476,6 +321,22 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP",
+   "source": "EU",
+   "title": "Coordinated preparedness testing and other preparedness actions",
+   "summary": "Expected Outcome: The types of deliverables are presented in two parts. The first part covers: Enhanced cooperation, preparedness and cybersecurity resilience in the EU; preparedness support services. Threat assessment and risk assessment services. The second part covers: Risk monitoring services Better compliance, coordinated vulnerability disclosure and monitoring Improved skills, via exercises and training courses, organisation of events, workshops. Stakeholder consultations and white papers…",
+   "opens": "2026-09-01",
+   "deadline": "2027-01-14",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP",
    "tags": [
     "Energi"
    ],
@@ -800,6 +661,22 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-11",
+   "source": "EU",
+   "title": "Capacity Building in Higher Education: Caribbean",
+   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
+   "opens": "2026-12-03",
+   "deadline": "2027-02-09",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-27"
+  },
+  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-3",
    "source": "EU",
    "title": "Capacity Building in Higher Education: South Mediterranean",
@@ -880,22 +757,6 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-11",
-   "source": "EU",
-   "title": "Capacity Building in Higher Education: Caribbean",
-   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
-   "opens": "2026-12-03",
-   "deadline": "2027-02-09",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-27"
-  },
-  {
    "id": "EU:HORIZON-BRIDGING-2027-06-02",
    "source": "EU",
    "title": "Valorising Horizon project results via innovation ecosystems",
@@ -913,22 +774,6 @@
     "Biomassa & sameldning",
     "Utsläpp",
     "Industriprocesser"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-BRIDGING-2027-01-10",
-   "source": "EU",
-   "title": "Autonomous Drive Ambition Cities (IA) - Apply AI",
-   "summary": "Expected Outcome: Development and demonstration of AI-enabled electric autonomous mobility services (level 4) in urban traffic, improving safety, sustainability, data sharing and commercial scalability across cities, through a large-scale demonstrator integrating 5 - 7 co-ordinated city pilots in 5 or more Member States or associated countries including at least one cross-border pilot between adjacent cities - to bring near-to-market autonomous driving technologies into real operations: Deliver…",
-   "opens": "2026-10-20",
-   "deadline": "2027-02-16",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-10",
-   "tags": [
-    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -963,6 +808,22 @@
     "Energi",
     "Utsläpp",
     "Industriprocesser"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-BRIDGING-2027-01-10",
+   "source": "EU",
+   "title": "Autonomous Drive Ambition Cities (IA) - Apply AI",
+   "summary": "Expected Outcome: Development and demonstration of AI-enabled electric autonomous mobility services (level 4) in urban traffic, improving safety, sustainability, data sharing and commercial scalability across cities, through a large-scale demonstrator integrating 5 - 7 co-ordinated city pilots in 5 or more Member States or associated countries including at least one cross-border pilot between adjacent cities - to bring near-to-market autonomous driving technologies into real operations: Deliver…",
+   "opens": "2026-10-20",
+   "deadline": "2027-02-16",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-10",
+   "tags": [
+    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -1080,6 +941,23 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:LIFE-2027-CET-ENERCOMFACILITY",
+   "source": "EU",
+   "title": "European Energy Communities Facility",
+   "summary": "Expected Impact: Proposals should present the concrete results which will be delivered by the activities and demonstrate how these results will contribute to the topic-specific impacts. This demonstration should rely on a solid analysis of the current situation, realistic assumptions and baselines, and establish clear causality links between activities, results and impacts. Proposals under this topic should demonstrate how they will contribute to the following outcomes, as relevant: Support the…",
+   "opens": "2026-12-01",
+   "deadline": "2027-03-02",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY",
+   "tags": [
+    "Energi",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-01"
+  },
+  {
    "id": "EU:HORIZON-BRIDGING-2027-05-01",
    "source": "EU",
    "title": "Skills for innovative SMEs",
@@ -1087,7 +965,7 @@
    "opens": "2026-12-01",
    "deadline": "2027-03-03",
    "rolling": false,
-   "status": "forthcoming",
+   "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-05-01",
    "tags": [
@@ -1213,22 +1091,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-WIDERA-2027-05-ERA-04",
-   "source": "EU",
-   "title": "Pillar III: Promoting public engagement in R&I and scientific literacy",
-   "summary": "Scope: This topic aims to promote the adoption of ERA policies and practices delivering innovative approaches for enhancing science-society links and promoting scientific literacy. Proposals should contribute to the impact “Increasing trust in science and alignment of R&amp;I with society’s needs, expectations and values”, thereby enhancing the democratic character and impact of science in the ERA. Applicants should select and clearly identify one area being addressed, choosing from the two are…",
-   "opens": "2026-12-08",
-   "deadline": "2027-03-11",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
    "id": "EU:HORIZON-WIDERA-2027-05-ERA-05",
    "source": "EU",
    "title": "Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system",
@@ -1245,6 +1107,22 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-WIDERA-2027-05-ERA-04",
+   "source": "EU",
+   "title": "Pillar III: Promoting public engagement in R&I and scientific literacy",
+   "summary": "Scope: This topic aims to promote the adoption of ERA policies and practices delivering innovative approaches for enhancing science-society links and promoting scientific literacy. Proposals should contribute to the impact “Increasing trust in science and alignment of R&amp;I with society’s needs, expectations and values”, thereby enhancing the democratic character and impact of science in the ERA. Applicants should select and clearly identify one area being addressed, choosing from the two are…",
+   "opens": "2026-12-08",
+   "deadline": "2027-03-11",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-WIDERA-2027-05-ERA-01",
    "source": "EU",
    "title": "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
@@ -1257,6 +1135,70 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01",
    "tags": [
     "Biomassa & sameldning"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
+   "source": "EU",
+   "title": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (IA) (Partnership in AI, Data and Robotics)",
+   "summary": "Expected Outcome: The Apply AI Strategy emphasises acceleration pipelines to ensure a smooth transition from research to deployment of AI-powered robotics. Projects under this topic will deliver common frameworks and reusable building blocks that can serve multiple sectors and use cases, reinforcing Europe’s ability to bring AI-driven robotics to scale. Project results are expected to contribute to all of the following expected outcomes: Wider and faster deployment of robotics, bridging the gap…",
+   "opens": "2026-11-17",
+   "deadline": "2027-03-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL4-2027-04-DATA-08",
+   "source": "EU",
+   "title": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)",
+   "summary": "Expected Outcome: Demand-side driven validation of open orchestration platforms across the telco-cloud edge continuum unlocking notably the transformative value of AI for European businesses, driving business growth in multiple industries strategic for Europe. Enabling the path towards sustainability and competitiveness of key vertical sectors in the EU, exploiting the innovative features of 3C/ telco-edge-cloud, including network features such as API (Application Program Interface) aggregation…",
+   "opens": "2026-11-17",
+   "deadline": "2027-03-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-08",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL4-2027-04-HUMAN-01",
+   "source": "EU",
+   "title": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)",
+   "summary": "Expected Outcome: Projects are expected to contribute to the following outcomes: Innovative and advanced XR hardware, advanced headsets, screens, wearables and haptic components, sensors and actuators, advanced chips for a deeper and closer-to-reality immersion, stimulating all human senses. Scope: In the recent years, hardware for Virtual Worlds made major breakthroughs, democratising headsets, sensors, actuators or haptic equipment. To keep this momentum and advancing further, new generation…",
+   "opens": "2026-11-17",
+   "deadline": "2027-03-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-HUMAN-01",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL4-2027-04-DATA-03",
+   "source": "EU",
+   "title": "New approaches for decentralized, federated and sustainable AI data processing (RIA)",
+   "summary": "Expected Outcome: Project results are expected to contribute to developing new approaches, tools and techniques that overcome the obstacles of today's centralised AI compute techniques: limits in the availability of energy and AI compute capacity in centralised standalone environments, limited availability of types of AI chips, data quality and security and latency in AI data processing. The ultimate objective is to help overcome EU’s AI compute capacity bottlenecks by offering alternative dece…",
+   "opens": "2026-11-17",
+   "deadline": "2027-03-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-03",
+   "tags": [
+    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -1295,38 +1237,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
-   "source": "EU",
-   "title": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (IA) (Partnership in AI, Data and Robotics)",
-   "summary": "Expected Outcome: The Apply AI Strategy emphasises acceleration pipelines to ensure a smooth transition from research to deployment of AI-powered robotics. Projects under this topic will deliver common frameworks and reusable building blocks that can serve multiple sectors and use cases, reinforcing Europe’s ability to bring AI-driven robotics to scale. Project results are expected to contribute to all of the following expected outcomes: Wider and faster deployment of robotics, bridging the gap…",
-   "opens": "2026-11-17",
-   "deadline": "2027-03-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL4-2027-04-DATA-08",
-   "source": "EU",
-   "title": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)",
-   "summary": "Expected Outcome: Demand-side driven validation of open orchestration platforms across the telco-cloud edge continuum unlocking notably the transformative value of AI for European businesses, driving business growth in multiple industries strategic for Europe. Enabling the path towards sustainability and competitiveness of key vertical sectors in the EU, exploiting the innovative features of 3C/ telco-edge-cloud, including network features such as API (Application Program Interface) aggregation…",
-   "opens": "2026-11-17",
-   "deadline": "2027-03-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-08",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
    "id": "EU:HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
    "source": "EU",
    "title": "EU Frontier AI Initiative: Developing frontier AI solutions that are safe and computationally efficient within Apply AI (RIA)",
@@ -1337,38 +1247,6 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL4-2027-04-DATA-03",
-   "source": "EU",
-   "title": "New approaches for decentralized, federated and sustainable AI data processing (RIA)",
-   "summary": "Expected Outcome: Project results are expected to contribute to developing new approaches, tools and techniques that overcome the obstacles of today's centralised AI compute techniques: limits in the availability of energy and AI compute capacity in centralised standalone environments, limited availability of types of AI chips, data quality and security and latency in AI data processing. The ultimate objective is to help overcome EU’s AI compute capacity bottlenecks by offering alternative dece…",
-   "opens": "2026-11-17",
-   "deadline": "2027-03-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-03",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL4-2027-04-HUMAN-01",
-   "source": "EU",
-   "title": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)",
-   "summary": "Expected Outcome: Projects are expected to contribute to the following outcomes: Innovative and advanced XR hardware, advanced headsets, screens, wearables and haptic components, sensors and actuators, advanced chips for a deeper and closer-to-reality immersion, stimulating all human senses. Scope: In the recent years, hardware for Virtual Worlds made major breakthroughs, democratising headsets, sensors, actuators or haptic equipment. To keep this momentum and advancing further, new generation…",
-   "opens": "2026-11-17",
-   "deadline": "2027-03-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-HUMAN-01",
    "tags": [
     "Energi"
    ],
@@ -1391,19 +1269,18 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-02-D3-30",
+   "id": "EU:HORIZON-CL5-2027-02-D2-06",
    "source": "EU",
-   "title": "Advancements in Direct Air Capture",
-   "summary": "Expected Outcome: Project results are expected to contribute to the following outcome: Accelerating the commercial availability of Direct Air Capture technologies. Scope: Projects are expected to aim at scaling up existing technical solutions to at least the level of pilot demonstration in relevant environments (TRL 7 or higher). Projects are expected to demonstrate: Improving the cost efficiency of the capture and regeneration process, including Balance of Plant; Improving material performance…",
+   "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
+   "summary": "Expected Outcome: Proposals are expected to contribute to all following points: Significantly enhanced competitiveness, resilience, and sustainability of the European battery cell manufacturing industry, achieving measurable reductions in capital expenditure (CAPEX), operational expenditure (OPEX), energy consumption, and environmental footprint compared to state-of-the-art processes. Demonstrated advanced manufacturing processes and equipment that substantially decrease battery production cost…",
    "opens": "2026-12-03",
    "deadline": "2027-03-31",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-06",
    "tags": [
-    "Energi",
-    "Utsläpp"
+    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -1421,76 +1298,6 @@
    "tags": [
     "Energi",
     "Bränslen"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-02-D3-08",
-   "source": "EU",
-   "title": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Advance in the realisation of the Strategic Energy Technology (SET) Plan Action of Renewable fuels and Bioenergy (for the fuels part) is supported, overcoming fragmentation by mobilizing resources and establishing across EU interregional value chains of renewable fuel technologies and by better alignment of public and private R&amp;I priorities and of funding mechanisms. All sector stakeholde…",
-   "opens": "2026-12-03",
-   "deadline": "2027-03-31",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-08",
-   "tags": [
-    "Energi",
-    "Vätgas",
-    "Bränslen",
-    "Biomassa & sameldning",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-02-D3-24",
-   "source": "EU",
-   "title": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Advanced, secure frugal (energy-, resource-, data- and cost-efficient, sustainable) AI tools for real-time grid operations (including protection), market operations (if relevant) and consumer empowerment in distributed energy systems. A demonstrated AI development environment integrated with the upgraded digital spine of the energy system and energy-saving consumer applications. Scaled-up capabi…",
-   "opens": "2026-12-03",
-   "deadline": "2027-03-31",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-24",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-02-D2-06",
-   "source": "EU",
-   "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
-   "summary": "Expected Outcome: Proposals are expected to contribute to all following points: Significantly enhanced competitiveness, resilience, and sustainability of the European battery cell manufacturing industry, achieving measurable reductions in capital expenditure (CAPEX), operational expenditure (OPEX), energy consumption, and environmental footprint compared to state-of-the-art processes. Demonstrated advanced manufacturing processes and equipment that substantially decrease battery production cost…",
-   "opens": "2026-12-03",
-   "deadline": "2027-03-31",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-06",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-02-D3-15",
-   "source": "EU",
-   "title": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)",
-   "summary": "Expected Outcome: The REPowerEU plan and the EU Solar Energy Strategy introduced targets for the deployment of solar PV amounting to 600 GWac by 2030. Complying with these targets will be crucial for the European Union to reach its climate targets and free itself from import dependency on fossil fuels and the costs this imposes on Europe’s competitiveness in terms of high energy prices. The Solar Strategy also introduces a target, which has been enshrined into the Net-Zero Industry Act, to re-c…",
-   "opens": "2026-12-03",
-   "deadline": "2027-03-31",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-15",
-   "tags": [
-    "Energi",
-    "Bränslen",
-    "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -1515,18 +1322,72 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-02-D2-05",
+   "id": "EU:HORIZON-CL5-2027-02-D3-24",
    "source": "EU",
-   "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
-   "summary": "Expected Outcome: Proposals are expected to contribute to all following points: Improving cost and recovery efficiency of existing scaled recycling technologies Demonstrated technological solutions capable of efficiently recycling diverse feedstocks, including production scrap, and mixed lithium-ion battery chemistries Improved European competitiveness by reducing EU dependence on imported raw materials through improved recycling processes Demonstrable compliance with the targets and requiremen…",
+   "title": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Advanced, secure frugal (energy-, resource-, data- and cost-efficient, sustainable) AI tools for real-time grid operations (including protection), market operations (if relevant) and consumer empowerment in distributed energy systems. A demonstrated AI development environment integrated with the upgraded digital spine of the energy system and energy-saving consumer applications. Scaled-up capabi…",
    "opens": "2026-12-03",
    "deadline": "2027-03-31",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-05",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-24",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-02-D3-30",
+   "source": "EU",
+   "title": "Advancements in Direct Air Capture",
+   "summary": "Expected Outcome: Project results are expected to contribute to the following outcome: Accelerating the commercial availability of Direct Air Capture technologies. Scope: Projects are expected to aim at scaling up existing technical solutions to at least the level of pilot demonstration in relevant environments (TRL 7 or higher). Projects are expected to demonstrate: Improving the cost efficiency of the capture and regeneration process, including Balance of Plant; Improving material performance…",
+   "opens": "2026-12-03",
+   "deadline": "2027-03-31",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30",
    "tags": [
     "Energi",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-02-D3-15",
+   "source": "EU",
+   "title": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)",
+   "summary": "Expected Outcome: The REPowerEU plan and the EU Solar Energy Strategy introduced targets for the deployment of solar PV amounting to 600 GWac by 2030. Complying with these targets will be crucial for the European Union to reach its climate targets and free itself from import dependency on fossil fuels and the costs this imposes on Europe’s competitiveness in terms of high energy prices. The Solar Strategy also introduces a target, which has been enshrined into the Net-Zero Industry Act, to re-c…",
+   "opens": "2026-12-03",
+   "deadline": "2027-03-31",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-15",
+   "tags": [
+    "Energi",
+    "Bränslen",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-02-D3-08",
+   "source": "EU",
+   "title": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Advance in the realisation of the Strategic Energy Technology (SET) Plan Action of Renewable fuels and Bioenergy (for the fuels part) is supported, overcoming fragmentation by mobilizing resources and establishing across EU interregional value chains of renewable fuel technologies and by better alignment of public and private R&amp;I priorities and of funding mechanisms. All sector stakeholde…",
+   "opens": "2026-12-03",
+   "deadline": "2027-03-31",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-08",
+   "tags": [
+    "Energi",
+    "Vätgas",
+    "Bränslen",
+    "Biomassa & sameldning",
     "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
@@ -1548,6 +1409,23 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-CL5-2027-02-D2-05",
+   "source": "EU",
+   "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
+   "summary": "Expected Outcome: Proposals are expected to contribute to all following points: Improving cost and recovery efficiency of existing scaled recycling technologies Demonstrated technological solutions capable of efficiently recycling diverse feedstocks, including production scrap, and mixed lithium-ion battery chemistries Improved European competitiveness by reducing EU dependence on imported raw materials through improved recycling processes Demonstrable compliance with the targets and requiremen…",
+   "opens": "2026-12-03",
+   "deadline": "2027-03-31",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-05",
+   "tags": [
+    "Energi",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-CL5-2027-02-D3-33",
    "source": "EU",
    "title": "Support to the SET Plan stakeholders’ groups in geothermal energy",
@@ -1565,36 +1443,20 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
+   "id": "EU:HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
    "source": "EU",
-   "title": "Optimising the water-nutrient-energy nexus for sustainable and climate smart agriculture in Africa (FNSSA)",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: agricultural actors implement sustainable practices for resource-efficient and climate-smart and biodiversity-friendly farming in diverse African agro-ecosystems; integrated water, nutrient and energy management systems are available to smallholder farms in Africa. Scope: A nexus approach that identifies and develops mutually beneficial knowledge, practices and tools in agriculture can enable…",
-   "opens": "2027-02-04",
-   "deadline": "2027-04-08",
+   "title": "Quantum Chips: Enabling Technologies",
+   "summary": "Expected Outcome: Projects are encouraged to demonstrate: Platform-agnostic usability of enabling subsystems across at least two quantum platforms, with documented interfaces to foundries or pilot lines. Miniaturisation and subsystem assembling enabling higher-scale quantum systems via co-packaging, heterogeneous integration or monolithic integration; Manufacturability and reliability gains, evidenced via pilot-line runs/MPWs, test reports and BoMs. Strengthened European supply capability and r…",
+   "opens": "2026-12-01",
+   "deadline": "2027-03-31",
    "rolling": false,
-   "status": "forthcoming",
+   "status": "open",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
    "tags": [
-    "Energi"
+    "Värme"
    ],
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
-   "source": "EU",
-   "title": "Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic)",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: increased circularity and reduced emissions of greenhouse gases and air pollutants in the economic sectors, services and product value chains at local and/or regional scale. This also includes an efficient valorisation of local resources, with positive effects on air and water quality as well as on biodiversity; widespread deployment and easier replication, scalability and visibility of circu…",
-   "opens": "2027-02-04",
-   "deadline": "2027-04-08",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
-   "tags": [
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
+   "firstSeen": "2026-12-01"
   },
   {
    "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
@@ -1613,6 +1475,22 @@
     "Industriprocesser"
    ],
    "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
+   "source": "EU",
+   "title": "Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic)",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: increased circularity and reduced emissions of greenhouse gases and air pollutants in the economic sectors, services and product value chains at local and/or regional scale. This also includes an efficient valorisation of local resources, with positive effects on air and water quality as well as on biodiversity; widespread deployment and easier replication, scalability and visibility of circu…",
+   "opens": "2027-02-04",
+   "deadline": "2027-04-08",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
   },
   {
    "id": "EU:HORIZON-MISS-2027-05-SOIL-05-two-stage",
@@ -1647,19 +1525,37 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-03-D5-16",
+   "id": "EU:HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
    "source": "EU",
-   "title": "Autonomous vessels in short sea shipping and inland waterways",
-   "summary": "Expected Outcome: Project outputs and results are expected to contribute to all the following expected outcomes: Demonstration of remote-control operation of vessels without crew, controlled remotely (degree three [1] ). Development of concepts for fully autonomous ship where the operating system on the vessel is able to make decisions and determine actions by itself (degree four [2] ). Strengthen market confidence in the integration of remote and automated navigation in ship types and services…",
+   "title": "Optimising the water-nutrient-energy nexus for sustainable and climate smart agriculture in Africa (FNSSA)",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: agricultural actors implement sustainable practices for resource-efficient and climate-smart and biodiversity-friendly farming in diverse African agro-ecosystems; integrated water, nutrient and energy management systems are available to smallholder farms in Africa. Scope: A nexus approach that identifies and develops mutually beneficial knowledge, practices and tools in agriculture can enable…",
+   "opens": "2027-02-04",
+   "deadline": "2027-04-08",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-04-Two-Stage-D2-07",
+   "source": "EU",
+   "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
+   "summary": "Expected Outcome: Proposals are expected to contribute to the generation of innovative battery concepts to safeguard future European competitiveness through innovative battery advanced materials and technologies contributing to green energy usage through enhanced energy storage and management capabilities. Depending on the areas listed in the scope, proposals are expected to cover all the respective bullet points: Area A: Development and validation of low-cost battery chemistries particularly s…",
    "opens": "2026-12-15",
    "deadline": "2027-04-14",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07",
    "tags": [
-    "Biomassa & sameldning",
-    "Utsläpp"
+    "Energi",
+    "Utsläpp",
+    "Industriprocesser",
+    "Värme"
    ],
    "firstSeen": "2026-11-13"
   },
@@ -1681,20 +1577,40 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-03-D5-08",
+   "id": "EU:HORIZON-CL5-2027-03-D5-18",
    "source": "EU",
-   "title": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
-   "summary": "Expected Outcome: Project results are expected to contribute to both of the following expected outcomes: Additive manufacturing including high performance polymers, composites and metals, offering significantly improved performance compared to state-of-the-art. Entire process including design / manufacturing / characterization and testing / certification. Sustainable aircraft circular design and manufacturing processes of individual high-value components towards further developing the innovatio…",
+   "title": "Enhanced electric operation and battery durability (ZEWT Partnership)",
+   "summary": "Expected Outcome: Project outputs and results are expected to contribute to all the following expected outcomes: Demonstrate autonomy, of at least 150 nm (or 277.8 KM for inland navigation) using electrical storage as the only energy source, while allowing rapid in-route zero-emission replenishment. Increase the power output, providing beyond 5 MW as peak propulsion power with corresponding grid capacity. Improve systems to increase the number charging cycles combined with high-power charging t…",
    "opens": "2026-12-15",
    "deadline": "2027-04-14",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18",
    "tags": [
-    "Energi"
+    "Energi",
+    "Bränslen",
+    "Utsläpp",
+    "Värme"
    ],
-   "firstSeen": "2026-10-27"
+   "firstSeen": "2026-11-17"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-03-D5-17",
+   "source": "EU",
+   "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes. Improved water resilience and good environmental and good ecological status in European waters and contribute to the achievement of the European Union's environmental targets, including the European Water Resilience Strategy and the European Ocean Pact. A comprehensive understanding of the future environmental impacts of waterborne transport on marine and other aquatic ecosystems, addressing…",
+   "opens": "2026-12-15",
+   "deadline": "2027-04-14",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17",
+   "tags": [
+    "Bränslen",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-11-17"
   },
   {
    "id": "EU:HORIZON-CL5-2027-03-D5-05",
@@ -1715,60 +1631,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-03-D5-06",
-   "source": "EU",
-   "title": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Standardised fire risk assessment for EVs’ [1] fire hazards in constrained spaces and areas such as underground/ built-in parking lots, garages, ferryboats and depots with and without charging facilities and during mono- or bidirectional charging. Innovative on-board and/or off-board affordable fire-detection, suppression, and containment measures and techniques. Standardised fire protocols a…",
-   "opens": "2026-12-15",
-   "deadline": "2027-04-14",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
-   "tags": [
-    "Bränslen",
-    "Utsläpp",
-    "Värme"
-   ],
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-03-D5-17",
-   "source": "EU",
-   "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes. Improved water resilience and good environmental and good ecological status in European waters and contribute to the achievement of the European Union's environmental targets, including the European Water Resilience Strategy and the European Ocean Pact. A comprehensive understanding of the future environmental impacts of waterborne transport on marine and other aquatic ecosystems, addressing…",
-   "opens": "2026-12-15",
-   "deadline": "2027-04-14",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17",
-   "tags": [
-    "Bränslen",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-11-17"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-03-D5-18",
-   "source": "EU",
-   "title": "Enhanced electric operation and battery durability (ZEWT Partnership)",
-   "summary": "Expected Outcome: Project outputs and results are expected to contribute to all the following expected outcomes: Demonstrate autonomy, of at least 150 nm (or 277.8 KM for inland navigation) using electrical storage as the only energy source, while allowing rapid in-route zero-emission replenishment. Increase the power output, providing beyond 5 MW as peak propulsion power with corresponding grid capacity. Improve systems to increase the number charging cycles combined with high-power charging t…",
-   "opens": "2026-12-15",
-   "deadline": "2027-04-14",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18",
-   "tags": [
-    "Energi",
-    "Bränslen",
-    "Utsläpp",
-    "Värme"
-   ],
-   "firstSeen": "2026-11-17"
-  },
-  {
    "id": "EU:HORIZON-CL5-2027-03-D5-03",
    "source": "EU",
    "title": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
@@ -1785,6 +1647,76 @@
     "Värme"
    ],
    "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-03-D5-16",
+   "source": "EU",
+   "title": "Autonomous vessels in short sea shipping and inland waterways",
+   "summary": "Expected Outcome: Project outputs and results are expected to contribute to all the following expected outcomes: Demonstration of remote-control operation of vessels without crew, controlled remotely (degree three [1] ). Development of concepts for fully autonomous ship where the operating system on the vessel is able to make decisions and determine actions by itself (degree four [2] ). Strengthen market confidence in the integration of remote and automated navigation in ship types and services…",
+   "opens": "2026-12-15",
+   "deadline": "2027-04-14",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
+   "tags": [
+    "Biomassa & sameldning",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-11-13"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-03-D5-08",
+   "source": "EU",
+   "title": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
+   "summary": "Expected Outcome: Project results are expected to contribute to both of the following expected outcomes: Additive manufacturing including high performance polymers, composites and metals, offering significantly improved performance compared to state-of-the-art. Entire process including design / manufacturing / characterization and testing / certification. Sustainable aircraft circular design and manufacturing processes of individual high-value components towards further developing the innovatio…",
+   "opens": "2026-12-15",
+   "deadline": "2027-04-14",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-03-D5-14",
+   "source": "EU",
+   "title": "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)",
+   "summary": "Expected Outcome: Project’s results are expected to contribute to the following expected outcomes: Full-scale demonstration of the combined solutions aiming to reduce ship GHG intensity and energy savings by at least 55%, compared to 2008 levels. Development of a standardized framework to verify improvements stemming from energy efficiency measures and standardized interfacing with certification of renewable energy solutions to strengthen the implementation of FuelEU Maritime. Explore and estab…",
+   "opens": "2026-12-15",
+   "deadline": "2027-04-14",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-14",
+   "tags": [
+    "Energi",
+    "Vätgas",
+    "Bränslen",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-03-D5-06",
+   "source": "EU",
+   "title": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Standardised fire risk assessment for EVs’ [1] fire hazards in constrained spaces and areas such as underground/ built-in parking lots, garages, ferryboats and depots with and without charging facilities and during mono- or bidirectional charging. Innovative on-board and/or off-board affordable fire-detection, suppression, and containment measures and techniques. Standardised fire protocols a…",
+   "opens": "2026-12-15",
+   "deadline": "2027-04-14",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
+   "tags": [
+    "Bränslen",
+    "Utsläpp",
+    "Värme"
+   ],
+   "firstSeen": "2026-11-13"
   },
   {
    "id": "EU:HORIZON-CL5-2027-03-D5-15",
@@ -1820,44 +1752,6 @@
     "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-03-D5-14",
-   "source": "EU",
-   "title": "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)",
-   "summary": "Expected Outcome: Project’s results are expected to contribute to the following expected outcomes: Full-scale demonstration of the combined solutions aiming to reduce ship GHG intensity and energy savings by at least 55%, compared to 2008 levels. Development of a standardized framework to verify improvements stemming from energy efficiency measures and standardized interfacing with certification of renewable energy solutions to strengthen the implementation of FuelEU Maritime. Explore and estab…",
-   "opens": "2026-12-15",
-   "deadline": "2027-04-14",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-14",
-   "tags": [
-    "Energi",
-    "Vätgas",
-    "Bränslen",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-04-Two-Stage-D2-07",
-   "source": "EU",
-   "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
-   "summary": "Expected Outcome: Proposals are expected to contribute to the generation of innovative battery concepts to safeguard future European competitiveness through innovative battery advanced materials and technologies contributing to green energy usage through enhanced energy storage and management capabilities. Depending on the areas listed in the scope, proposals are expected to cover all the respective bullet points: Area A: Development and validation of low-cost battery chemistries particularly s…",
-   "opens": "2026-12-15",
-   "deadline": "2027-04-14",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07",
-   "tags": [
-    "Energi",
-    "Utsläpp",
-    "Industriprocesser",
-    "Värme"
-   ],
-   "firstSeen": "2026-11-13"
   },
   {
    "id": "EU:HORIZON-CL6-2027-03-GOVERNANCE-03",
@@ -1908,6 +1802,38 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-INFRA-2027-DEV-01-03",
+   "source": "EU",
+   "title": "Consolidation of the research infrastructure landscape – individual support for evolution, long-term sustainability and emerging needs of pan-European research infrastructures",
+   "summary": "Expected Outcome: Project results are expected to contribute to several of the following expected outcomes: better structured and strengthened European research infrastructure landscape; new services available to a wider user community, including participants in other parts of Horizon Europe, allowing to better tackle scientific and societal challenges; increased capacity to address EU policy priorities and/or socio-economic challenges; reinforced global competitiveness of the European Research…",
+   "opens": "2027-03-09",
+   "deadline": "2027-06-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-DEV-01-03",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-INFRA-2027-SERV-01-01",
+   "source": "EU",
+   "title": "Access to research infrastructures, their resources and services: large-scale pilots for more integrated scheme across (sub)domains",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: More efficient access to the best research infrastructures available to researchers and innovators to conduct basic and applied research and foster innovation, irrespective of location. A single-entry point access portal, integrated or interoperable catalogues of services and converging access conditions and selection procedures; A step towards a longer-term sustainable access programme harmonis…",
+   "opens": "2027-03-09",
+   "deadline": "2027-06-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-SERV-01-01",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-INFRA-2027-DEV-01-01",
    "source": "EU",
    "title": "Preparatory phase of new ESFRI research infrastructure projects",
@@ -1940,6 +1866,22 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-BRIDGING-2027-03-04",
+   "source": "EU",
+   "title": "Supporting the long-term resilience and European sovereignty of critical research data and knowledge repositories and scientific services for the life sciences",
+   "summary": "Expected Outcome: Proposals are expected to contribute to all the following expected outcomes: Increased resilience and sovereignty of critical European research data and knowledge repositories and scientific services used in the life sciences [1] , including in particular biomedical and biomolecular related disciplines. Further integration of trusted, FAIR data [2] and research infrastructures in the European Open Science Cloud (EOSC) [3] Federation. Increased European leadership and contribut…",
+   "opens": "2027-03-09",
+   "deadline": "2027-06-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-04",
+   "tags": [
+    "Biomassa & sameldning"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-BRIDGING-2027-03-07",
    "source": "EU",
    "title": "Europe’s world class research and technology infrastructures as strategic assets for talent to Choose Europe",
@@ -1966,54 +1908,6 @@
    "status": "forthcoming",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-06",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-BRIDGING-2027-03-04",
-   "source": "EU",
-   "title": "Supporting the long-term resilience and European sovereignty of critical research data and knowledge repositories and scientific services for the life sciences",
-   "summary": "Expected Outcome: Proposals are expected to contribute to all the following expected outcomes: Increased resilience and sovereignty of critical European research data and knowledge repositories and scientific services used in the life sciences [1] , including in particular biomedical and biomolecular related disciplines. Further integration of trusted, FAIR data [2] and research infrastructures in the European Open Science Cloud (EOSC) [3] Federation. Increased European leadership and contribut…",
-   "opens": "2027-03-09",
-   "deadline": "2027-06-15",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-04",
-   "tags": [
-    "Biomassa & sameldning"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-INFRA-2027-SERV-01-01",
-   "source": "EU",
-   "title": "Access to research infrastructures, their resources and services: large-scale pilots for more integrated scheme across (sub)domains",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: More efficient access to the best research infrastructures available to researchers and innovators to conduct basic and applied research and foster innovation, irrespective of location. A single-entry point access portal, integrated or interoperable catalogues of services and converging access conditions and selection procedures; A step towards a longer-term sustainable access programme harmonis…",
-   "opens": "2027-03-09",
-   "deadline": "2027-06-15",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-SERV-01-01",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-INFRA-2027-DEV-01-03",
-   "source": "EU",
-   "title": "Consolidation of the research infrastructure landscape – individual support for evolution, long-term sustainability and emerging needs of pan-European research infrastructures",
-   "summary": "Expected Outcome: Project results are expected to contribute to several of the following expected outcomes: better structured and strengthened European research infrastructure landscape; new services available to a wider user community, including participants in other parts of Horizon Europe, allowing to better tackle scientific and societal challenges; increased capacity to address EU policy priorities and/or socio-economic challenges; reinforced global competitiveness of the European Research…",
-   "opens": "2027-03-09",
-   "deadline": "2027-06-15",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-INFRA-2027-DEV-01-03",
    "tags": [
     "Energi"
    ],
@@ -2052,6 +1946,24 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-CL5-2027-05-D2-08",
+   "source": "EU",
+   "title": "Demonstration for Long-duration Battery Energy Storage Systems (BATT4EU Partnership)",
+   "summary": "Expected Outcome: Projects are expected to contribute to all of the following outcomes: Demonstrated system-level long-duration energy storage (LDES) solutions, explicitly aimed at enhancing grid stability, resilience, and flexibility in Europe. Substantial reduction of Europe's dependence on critical raw materials through the use of abundant, low-cost, and sustainable materials. Contribute to strategic insights for a coherent EU-wide stationary storage deployment strategy, enhancing European e…",
+   "opens": "2027-05-05",
+   "deadline": "2027-09-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D2-08",
+   "tags": [
+    "Energi",
+    "Hög temperatur",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-CL5-2027-05-D4-06",
    "source": "EU",
    "title": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres",
@@ -2086,23 +1998,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-05-D4-09",
-   "source": "EU",
-   "title": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Based on the results of the project, at least one industrial sector with a significant heating demand in the EU and Associated Countries develops pathways and business models to measurably increase the industrial excess/waste heat recovery and conversion to power, thereby reducing their energy costs. Measurable improvement of industrial excess/waste heat recovery and conversion to power, poss…",
-   "opens": "2027-05-05",
-   "deadline": "2027-09-15",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-09",
-   "tags": [
-    "Energi",
-    "Värme"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
    "id": "EU:HORIZON-CL5-2027-05-D4-07",
    "source": "EU",
    "title": "Integrating circularity in LCA-based modelling frameworks for renovation of buildings (Built4People Partnership)",
@@ -2120,20 +2015,19 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-05-D2-08",
+   "id": "EU:HORIZON-CL5-2027-05-D4-09",
    "source": "EU",
-   "title": "Demonstration for Long-duration Battery Energy Storage Systems (BATT4EU Partnership)",
-   "summary": "Expected Outcome: Projects are expected to contribute to all of the following outcomes: Demonstrated system-level long-duration energy storage (LDES) solutions, explicitly aimed at enhancing grid stability, resilience, and flexibility in Europe. Substantial reduction of Europe's dependence on critical raw materials through the use of abundant, low-cost, and sustainable materials. Contribute to strategic insights for a coherent EU-wide stationary storage deployment strategy, enhancing European e…",
+   "title": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Based on the results of the project, at least one industrial sector with a significant heating demand in the EU and Associated Countries develops pathways and business models to measurably increase the industrial excess/waste heat recovery and conversion to power, thereby reducing their energy costs. Measurable improvement of industrial excess/waste heat recovery and conversion to power, poss…",
    "opens": "2027-05-05",
    "deadline": "2027-09-15",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D2-08",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-09",
    "tags": [
     "Energi",
-    "Hög temperatur",
-    "Utsläpp"
+    "Värme"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -2211,22 +2105,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-MISS-2027-03-OCEAN-05",
-   "source": "EU",
-   "title": "Large-scale demonstration of protection, restoration and management of blue forest ecosystems in European sea basins",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Increased area and improved condition of marine and coastal vegetated habitats within EU waters through effective on-site conservation, restoration and management of activities to help deliver on the objectives of the Nature Restoration Regulation; Maintained and enhanced capacity of blue carbon ecosystems to naturally store carbon, supporting EU climate mitigation goals; Enhanced capacity of…",
-   "opens": "2027-02-09",
-   "deadline": "2027-09-21",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-05",
-   "tags": [
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
    "id": "EU:HORIZON-MISS-2027-01-CLIMA-02",
    "source": "EU",
    "title": "Researching and applying the potential of Artificial Intelligence to foster climate resilience at the regional and local levels",
@@ -2243,35 +2121,17 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-MISS-2027-03-OCEAN-01",
+   "id": "EU:HORIZON-MISS-2027-03-OCEAN-05",
    "source": "EU",
-   "title": "Increasing riparian and coastal areas resilience to climate change, including in waterfront cities and islands.",
-   "summary": "Expected Outcome: This topic aims at directly engaging with and supporting riparian and coastal areas, waterfront cities and islands and their communities in demonstrating and accelerating the transitions needed for achieving one or several objectives of the Mission “Restore our Ocean and Waters”. The participation of relevant public bodies managing those areas and their communities as partners of the consortium is strongly encouraged. Project results are expected to contribute to all the follo…",
+   "title": "Large-scale demonstration of protection, restoration and management of blue forest ecosystems in European sea basins",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Increased area and improved condition of marine and coastal vegetated habitats within EU waters through effective on-site conservation, restoration and management of activities to help deliver on the objectives of the Nature Restoration Regulation; Maintained and enhanced capacity of blue carbon ecosystems to naturally store carbon, supporting EU climate mitigation goals; Enhanced capacity of…",
    "opens": "2027-02-09",
    "deadline": "2027-09-21",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-01",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-05",
    "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-MISS-2027-03-OCEAN-03",
-   "source": "EU",
-   "title": "Green, circular and resilient harbours",
-   "summary": "Expected Outcome: This topic aims at directly engaging and supporting harbour/ports and their communities in demonstrating and accelerating the transitions needed for achieving one or several objectives of the Mission “Restore our Ocean and Waters”. The participation of relevant public bodies managing port authorities and their communities as partners of the consortium is strongly encouraged. Project results are expected to contribute to all of the following expected outcomes: Measurable, quant…",
-   "opens": "2027-02-09",
-   "deadline": "2027-09-21",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-03",
-   "tags": [
-    "Energi",
-    "Bränslen",
     "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
@@ -2294,70 +2154,38 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL6-2027-01-BIODIV-01",
+   "id": "EU:HORIZON-MISS-2027-03-OCEAN-03",
    "source": "EU",
-   "title": "Integrating Remote Sensing and in-situ observations of Biodiversity, towards a fully interoperable observation and data framework",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: advancing robust, policy-relevant ecosystem assessment, nature protection and restoration planning activities, and biodiversity trend prediction based on fit for purpose data, thus supporting EU biodiversity and climate objectives; strengthened capacity of researchers, practitioners and decision-makers to improve biodiversity monitoring practices and address knowledge gaps via the integration…",
-   "opens": "2027-04-20",
-   "deadline": "2027-09-22",
+   "title": "Green, circular and resilient harbours",
+   "summary": "Expected Outcome: This topic aims at directly engaging and supporting harbour/ports and their communities in demonstrating and accelerating the transitions needed for achieving one or several objectives of the Mission “Restore our Ocean and Waters”. The participation of relevant public bodies managing port authorities and their communities as partners of the consortium is strongly encouraged. Project results are expected to contribute to all of the following expected outcomes: Measurable, quant…",
+   "opens": "2027-02-09",
+   "deadline": "2027-09-21",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-BIODIV-01",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-03",
    "tags": [
     "Energi",
+    "Bränslen",
     "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL6-2027-01-ZEROPOLLUTION-03",
+   "id": "EU:HORIZON-MISS-2027-03-OCEAN-01",
    "source": "EU",
-   "title": "Improve the capacity to monitor and reduce air pollution from agriculture",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: monitoring, reporting and verification (MRV) of air pollutants at farm level is improved; human health and environment (including biodiversity) benefit from reduced impacts of air pollution from agriculture; EU policies preventing and reducing air pollution are supported with more comprehensive, harmonised and accurate scientific evidence, tools and methods to estimate the emissions; farmers,…",
-   "opens": "2027-04-20",
-   "deadline": "2027-09-22",
+   "title": "Increasing riparian and coastal areas resilience to climate change, including in waterfront cities and islands.",
+   "summary": "Expected Outcome: This topic aims at directly engaging with and supporting riparian and coastal areas, waterfront cities and islands and their communities in demonstrating and accelerating the transitions needed for achieving one or several objectives of the Mission “Restore our Ocean and Waters”. The participation of relevant public bodies managing those areas and their communities as partners of the consortium is strongly encouraged. Project results are expected to contribute to all the follo…",
+   "opens": "2027-02-09",
+   "deadline": "2027-09-21",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-03",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-03-OCEAN-01",
    "tags": [
-    "Utsläpp"
+    "Energi"
    ],
    "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL6-2027-01-ZEROPOLLUTION-01",
-   "source": "EU",
-   "title": "Replacing hazardous substances in biocidal products",
-   "summary": "Expected Outcome: Project results are expected to contribute driving the innovation of public authorities and industrial operators confronted with the Biocidal products regulation (EC) No 528/2012, within the 'safe and sustainable by design' framework. The outcomes should support the goals of the Commission communication on: Building the future with nature: Boosting Biotechnology and Biomanufacturing in the EU, of the EU Startup and Scaleup Strategy, of the Strategy for European Life Sciences a…",
-   "opens": "2027-04-20",
-   "deadline": "2027-09-22",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-01",
-   "tags": [
-    "Bränslen"
-   ],
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-02",
-   "source": "EU",
-   "title": "Enhancing ecodesign and circularity of construction products",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: material and product manufacturers apply ecodesign principles in developing and manufacturing products that are safe and contribute significantly to EU climate, zero pollution, circular economy, and biodiversity goals, e.g., through biodiversity-enhancing circular design; consumers and professionals benefit from more sustainable and circular products, i.e. durable, safe, reliable, reusable, r…",
-   "opens": "2027-04-20",
-   "deadline": "2027-09-22",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-02",
-   "tags": [
-    "Utsläpp",
-    "Industriprocesser"
-   ],
-   "firstSeen": "2026-11-18"
   },
   {
    "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-06",
@@ -2390,6 +2218,55 @@
     "Energi"
    ],
    "firstSeen": "2026-11-01"
+  },
+  {
+   "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-01",
+   "source": "EU",
+   "title": "Enhancing ecodesign and circularity of consumer electronics",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: material and product manufacturers apply relevant ecodesign, including design for circularity and design for recycling principles in developing and manufacturing products that contribute significantly to EU climate and through reduction of emissions and resource extraction to biodiversity goals, zero pollution, water resilience, circular economy, as well as open strategic autonomy; consumers…",
+   "opens": "2027-04-20",
+   "deadline": "2027-09-22",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-01",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "EU:HORIZON-CL6-2027-01-BIODIV-06",
+   "source": "EU",
+   "title": "Living labs driving transformative change via knowledge integration and inclusive governance",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: society and decision-makers are provided with enhanced governance frameworks that integrate knowledge across ecosystems (terrestrial, freshwater and marine) and/or societal challenges, helping overcome institutional barriers, power asymmetries, and policy fragmentation to accelerate transformative change towards a nature positive economy and support EU climate goals; practitioners and public aut…",
+   "opens": "2027-04-20",
+   "deadline": "2027-09-22",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-BIODIV-06",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-02",
+   "source": "EU",
+   "title": "Enhancing ecodesign and circularity of construction products",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: material and product manufacturers apply ecodesign principles in developing and manufacturing products that are safe and contribute significantly to EU climate, zero pollution, circular economy, and biodiversity goals, e.g., through biodiversity-enhancing circular design; consumers and professionals benefit from more sustainable and circular products, i.e. durable, safe, reliable, reusable, r…",
+   "opens": "2027-04-20",
+   "deadline": "2027-09-22",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-02",
+   "tags": [
+    "Utsläpp",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-11-18"
   },
   {
    "id": "EU:HORIZON-CL6-2027-01-ZEROPOLLUTION-02",
@@ -2444,41 +2321,6 @@
    "firstSeen": "2026-11-18"
   },
   {
-   "id": "EU:HORIZON-CL6-2027-01-ZEROPOLLUTION-04",
-   "source": "EU",
-   "title": "Europe-wide environmental benchmarking system of the industrial bioeconomy sectors",
-   "summary": "Expected Outcome: The successful proposal funded under this topic will provide guidelines to industrial operators as well as administrators for contributing to the objectives of the Industrial and Livestock Rearing Emissions Directive, the Clean Industrial Deal and the Zero-pollution Action Plan, addressing technical goals in the scope of the Communication on boosting biotechnology and biomanufacturing in the EU and in the new EU bioeconomy strategy. Project results are expected to contribute t…",
-   "opens": "2027-04-20",
-   "deadline": "2027-09-22",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04",
-   "tags": [
-    "Energi",
-    "Bränslen",
-    "Utsläpp",
-    "Industriprocesser"
-   ],
-   "firstSeen": "2026-11-18"
-  },
-  {
-   "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-01",
-   "source": "EU",
-   "title": "Enhancing ecodesign and circularity of consumer electronics",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: material and product manufacturers apply relevant ecodesign, including design for circularity and design for recycling principles in developing and manufacturing products that contribute significantly to EU climate and through reduction of emissions and resource extraction to biodiversity goals, zero pollution, water resilience, circular economy, as well as open strategic autonomy; consumers…",
-   "opens": "2027-04-20",
-   "deadline": "2027-09-22",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-01",
-   "tags": [
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-11-18"
-  },
-  {
    "id": "EU:HORIZON-CL6-2027-01-CIRCBIO-07",
    "source": "EU",
    "title": "Improving biomass flows for a sustainable and circular bioeconomy",
@@ -2496,18 +2338,51 @@
    "firstSeen": "2026-11-13"
   },
   {
-   "id": "EU:HORIZON-CL6-2027-01-BIODIV-06",
+   "id": "EU:HORIZON-CL6-2027-01-BIODIV-01",
    "source": "EU",
-   "title": "Living labs driving transformative change via knowledge integration and inclusive governance",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: society and decision-makers are provided with enhanced governance frameworks that integrate knowledge across ecosystems (terrestrial, freshwater and marine) and/or societal challenges, helping overcome institutional barriers, power asymmetries, and policy fragmentation to accelerate transformative change towards a nature positive economy and support EU climate goals; practitioners and public aut…",
+   "title": "Integrating Remote Sensing and in-situ observations of Biodiversity, towards a fully interoperable observation and data framework",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: advancing robust, policy-relevant ecosystem assessment, nature protection and restoration planning activities, and biodiversity trend prediction based on fit for purpose data, thus supporting EU biodiversity and climate objectives; strengthened capacity of researchers, practitioners and decision-makers to improve biodiversity monitoring practices and address knowledge gaps via the integration…",
    "opens": "2027-04-20",
    "deadline": "2027-09-22",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-BIODIV-06",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-BIODIV-01",
    "tags": [
-    "Energi"
+    "Energi",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL6-2027-01-ZEROPOLLUTION-01",
+   "source": "EU",
+   "title": "Replacing hazardous substances in biocidal products",
+   "summary": "Expected Outcome: Project results are expected to contribute driving the innovation of public authorities and industrial operators confronted with the Biocidal products regulation (EC) No 528/2012, within the 'safe and sustainable by design' framework. The outcomes should support the goals of the Commission communication on: Building the future with nature: Boosting Biotechnology and Biomanufacturing in the EU, of the EU Startup and Scaleup Strategy, of the Strategy for European Life Sciences a…",
+   "opens": "2027-04-20",
+   "deadline": "2027-09-22",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-01",
+   "tags": [
+    "Bränslen"
+   ],
+   "firstSeen": "2026-11-13"
+  },
+  {
+   "id": "EU:HORIZON-CL6-2027-01-ZEROPOLLUTION-03",
+   "source": "EU",
+   "title": "Improve the capacity to monitor and reduce air pollution from agriculture",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: monitoring, reporting and verification (MRV) of air pollutants at farm level is improved; human health and environment (including biodiversity) benefit from reduced impacts of air pollution from agriculture; EU policies preventing and reducing air pollution are supported with more comprehensive, harmonised and accurate scientific evidence, tools and methods to estimate the emissions; farmers,…",
+   "opens": "2027-04-20",
+   "deadline": "2027-09-22",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-03",
+   "tags": [
+    "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -2531,6 +2406,41 @@
    "firstSeen": "2026-11-01"
   },
   {
+   "id": "EU:HORIZON-CL6-2027-01-ZEROPOLLUTION-04",
+   "source": "EU",
+   "title": "Europe-wide environmental benchmarking system of the industrial bioeconomy sectors",
+   "summary": "Expected Outcome: The successful proposal funded under this topic will provide guidelines to industrial operators as well as administrators for contributing to the objectives of the Industrial and Livestock Rearing Emissions Directive, the Clean Industrial Deal and the Zero-pollution Action Plan, addressing technical goals in the scope of the Communication on boosting biotechnology and biomanufacturing in the EU and in the new EU bioeconomy strategy. Project results are expected to contribute t…",
+   "opens": "2027-04-20",
+   "deadline": "2027-09-22",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-ZEROPOLLUTION-04",
+   "tags": [
+    "Energi",
+    "Bränslen",
+    "Utsläpp",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "EU:HORIZON-MISS-2027-07-CLIMA-CIT-NEB-01",
+   "source": "EU",
+   "title": "Urban nature: supporting restoration of urban ecosystems, along urban transport networks and in the built environment",
+   "summary": "Expected Outcome: Projects are expected to contribute to all of the following outcomes: Development of approaches, tools and methods, on how and where to restore, increase and maintain urban green space and tree canopy cover to achieve the greatest positive impacts - on climate mitigation, adaptation and resilience, biodiversity, soil, air and water quality, quality of life, and human health. Uptake and deployment of solutions to map, restore, increase and maintain urban green space and tree ca…",
+   "opens": "2027-02-09",
+   "deadline": "2027-09-22",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-07-CLIMA-CIT-NEB-01",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-MISS-2027-07-CLIMA-CIT-CCRI-02",
    "source": "EU",
    "title": "Deploying innovative wastewater management, treatment and valorisation solutions in European cities and regions in the context of climate change",
@@ -2546,22 +2456,6 @@
     "Bränslen",
     "Utsläpp",
     "Värme"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-MISS-2027-07-CLIMA-CIT-NEB-01",
-   "source": "EU",
-   "title": "Urban nature: supporting restoration of urban ecosystems, along urban transport networks and in the built environment",
-   "summary": "Expected Outcome: Projects are expected to contribute to all of the following outcomes: Development of approaches, tools and methods, on how and where to restore, increase and maintain urban green space and tree canopy cover to achieve the greatest positive impacts - on climate mitigation, adaptation and resilience, biodiversity, soil, air and water quality, quality of life, and human health. Uptake and deployment of solutions to map, restore, increase and maintain urban green space and tree ca…",
-   "opens": "2027-02-09",
-   "deadline": "2027-09-22",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-07-CLIMA-CIT-NEB-01",
-   "tags": [
-    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -2599,6 +2493,22 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-CL6-2027-02-CLIMATE-03",
+   "source": "EU",
+   "title": "Carbon farming innovation and scale-up",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: models, methods and data needed for the quantification of carbon farming activities and results are available for integration in a single monitoring, reporting and verification (MRV) system, so that the costs and burden associated to carbon farming MRV are reduced to a minimum; use of carbon-removal and emission-reduction certification is facilitated at scale, and the EU Carbon Removals and C…",
+   "opens": "2027-04-20",
+   "deadline": "2027-09-23",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-CLIMATE-03",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-CL6-2027-02-FARM2FORK-07",
    "source": "EU",
    "title": "Towards commercialization of food systems microbiome solutions",
@@ -2612,38 +2522,6 @@
    "tags": [
     "Bränslen",
     "Industriprocesser"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL6-2027-02-FARM2FORK-02",
-   "source": "EU",
-   "title": "Increasing mitigation of GHG emissions and feed efficiency through feed additives",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: farmers experience increasing benefits from the adoption of safe, efficient, practical and affordable improved or novel feed additives and related practices that reduce GHG and air pollutants emissions, minimize environmental impact and have neither adverse effects on animal productivity nor on animal welfare; Farmer and agricultural advisors gain improved access to knowledge, resources and d…",
-   "opens": "2027-04-20",
-   "deadline": "2027-09-23",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-02",
-   "tags": [
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-11-28"
-  },
-  {
-   "id": "EU:HORIZON-CL6-2027-02-CLIMATE-03",
-   "source": "EU",
-   "title": "Carbon farming innovation and scale-up",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: models, methods and data needed for the quantification of carbon farming activities and results are available for integration in a single monitoring, reporting and verification (MRV) system, so that the costs and burden associated to carbon farming MRV are reduced to a minimum; use of carbon-removal and emission-reduction certification is facilitated at scale, and the EU Carbon Removals and C…",
-   "opens": "2027-04-20",
-   "deadline": "2027-09-23",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-CLIMATE-03",
-   "tags": [
-    "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -2681,20 +2559,20 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-06-D6-08",
+   "id": "EU:HORIZON-CL6-2027-02-FARM2FORK-02",
    "source": "EU",
-   "title": "Enhancing Mobility for All: affordable, reliable, and accessible multimodal transport for inclusive rural and urban connectivity – Societal Readiness pilot",
-   "summary": "Expected Outcome: Proposals should address all of the following outcomes: Strategies, best practices and innovative solutions are made available to local authorities and actors to improve the availability, accessibility, and affordability of rural-urban transport and provide rural and urban populations in a vulnerable situation with better access to services and opportunities; Integrated multimodal solutions, which ensure seamless transitions between rural and urban transport modes improving fi…",
-   "opens": "2027-06-03",
-   "deadline": "2027-10-07",
+   "title": "Increasing mitigation of GHG emissions and feed efficiency through feed additives",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: farmers experience increasing benefits from the adoption of safe, efficient, practical and affordable improved or novel feed additives and related practices that reduce GHG and air pollutants emissions, minimize environmental impact and have neither adverse effects on animal productivity nor on animal welfare; Farmer and agricultural advisors gain improved access to knowledge, resources and d…",
+   "opens": "2027-04-20",
+   "deadline": "2027-09-23",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-08",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-02",
    "tags": [
-    "Energi"
+    "Utsläpp"
    ],
-   "firstSeen": "2026-10-27"
+   "firstSeen": "2026-11-28"
   },
   {
    "id": "EU:HORIZON-CL5-2027-06-D6-04",
@@ -2713,36 +2591,18 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-MISS-2027-04-CIT-05",
+   "id": "EU:HORIZON-CL5-2027-06-D6-08",
    "source": "EU",
-   "title": "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)",
-   "summary": "Expected Outcome: Projects are expected to contribute to the following outcomes: Public procurers stimulate from demand side the competitive development of market ready innovative solutions to reduce greenhouse gas and air pollutants emissions that can contribute to the transition of local communities towards climate neutrality, whilst strengthening EU open strategic autonomy [1] ; Public procurers leverage PCP to bring to the market innovative solutions in sectors relevant for climate change m…",
-   "opens": "2027-02-09",
+   "title": "Enhancing Mobility for All: affordable, reliable, and accessible multimodal transport for inclusive rural and urban connectivity – Societal Readiness pilot",
+   "summary": "Expected Outcome: Proposals should address all of the following outcomes: Strategies, best practices and innovative solutions are made available to local authorities and actors to improve the availability, accessibility, and affordability of rural-urban transport and provide rural and urban populations in a vulnerable situation with better access to services and opportunities; Integrated multimodal solutions, which ensure seamless transitions between rural and urban transport modes improving fi…",
+   "opens": "2027-06-03",
    "deadline": "2027-10-07",
    "rolling": false,
    "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-05",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-08",
    "tags": [
-    "Energi",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-MISS-2027-04-CIT-CCRI-04",
-   "source": "EU",
-   "title": "Advancing circular logistics solutions in cities",
-   "summary": "Expected Outcome: Projects are expected to contribute to all the following outcomes: Accelerated transition towards circular economy in the freight transport sector and throughout the urban logistics value chain, contributing to the objectives of the Climate-neutral and Smart Cities Mission and the EU Circular Cities and Regions Initiative (CCRI); Increased adoption by logistics operators of new and tested circular systemic logistics solutions, including modular loading units and reusable trans…",
-   "opens": "2027-02-09",
-   "deadline": "2027-10-07",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04",
-   "tags": [
-    "Energi",
-    "Utsläpp"
+    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -2798,6 +2658,40 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-MISS-2027-04-CIT-05",
+   "source": "EU",
+   "title": "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)",
+   "summary": "Expected Outcome: Projects are expected to contribute to the following outcomes: Public procurers stimulate from demand side the competitive development of market ready innovative solutions to reduce greenhouse gas and air pollutants emissions that can contribute to the transition of local communities towards climate neutrality, whilst strengthening EU open strategic autonomy [1] ; Public procurers leverage PCP to bring to the market innovative solutions in sectors relevant for climate change m…",
+   "opens": "2027-02-09",
+   "deadline": "2027-10-07",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-05",
+   "tags": [
+    "Energi",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-MISS-2027-04-CIT-CCRI-04",
+   "source": "EU",
+   "title": "Advancing circular logistics solutions in cities",
+   "summary": "Expected Outcome: Projects are expected to contribute to all the following outcomes: Accelerated transition towards circular economy in the freight transport sector and throughout the urban logistics value chain, contributing to the objectives of the Climate-neutral and Smart Cities Mission and the EU Circular Cities and Regions Initiative (CCRI); Increased adoption by logistics operators of new and tested circular systemic logistics solutions, including modular loading units and reusable trans…",
+   "opens": "2027-02-09",
+   "deadline": "2027-10-07",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04",
+   "tags": [
+    "Energi",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-CL3-2027-01-BM-03",
    "source": "EU",
    "title": "Detection and characterisation of threats or illegal/ smuggled goods in cargo",
@@ -2833,6 +2727,54 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-CL5-2027-07-D3-17",
+   "source": "EU",
+   "title": "PV based electrification of the economy: Designing & optimising PV systems supporting industrial electrification and promoting participation in electricity markets (EUPI-PV Partnership)",
+   "summary": "Expected Outcome: Large PV systems such as utility scale PV are evolving towards higher voltage architecture (&gt;=3kV) with the objective to minimize losses and improve system efficiency at lower costs. The intention is to integrate also storage into such (hybrid) PV systems offering flexibility. It is consequently essential to build a blueprint for the implementation of high voltage large PV systems and the development of Direct Current (DC) networks around strategic end users for high voltag…",
+   "opens": "2027-08-04",
+   "deadline": "2027-12-01",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-17",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-07-D3-25",
+   "source": "EU",
+   "title": "Advanced TSO control rooms to enhance grid observability, stability and resilience",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Enhanced reliability, resilience, and efficiency of electricity transmission grids. Grid congestion is managed efficiently; Enhanced observability of grids and improved forecasting of supply, demand, grid capacity availability, and flexibility; Transmission system operators (TSO) leverage modern digital solutions and employ improved systems to effectively manage their grids and improve interoper…",
+   "opens": "2027-08-04",
+   "deadline": "2027-12-01",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-25",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-07-D3-11",
+   "source": "EU",
+   "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
+   "summary": "Expected Outcome: For a renewables-based electricity system sufficient flexible and also in the long-run fully sustainable hydropower capacity is pivotal. Project results are expected to contribute to all of the following expected outcomes: Enhancing the capacities of the hydropower fleet to contribute with variable renewables base load to a secure and stable electricity system, including by modernising grid integration and hydropower fleet control. Increase technology leadership, competitivene…",
+   "opens": "2027-08-04",
+   "deadline": "2027-12-01",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-11",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-CL5-2027-07-D3-32",
    "source": "EU",
    "title": "Delivery of industrial CCUS clusters – Societal Readiness pilot",
@@ -2847,6 +2789,38 @@
     "Energi",
     "Vätgas",
     "Utsläpp"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-07-D3-28",
+   "source": "EU",
+   "title": "Community of practice - Data-Driven Decision-Making in Energy",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Enhanced EU cooperation to generate knowledge sharing on data and analytics used for the planning and operation of European grids, and market integration; Better EU coordination with regard to planning and simulation tools to support the development of electricity grids and integration of RES are made available to the research, academia, grid operators, and key actors in the energy value chains;…",
+   "opens": "2027-08-04",
+   "deadline": "2027-12-01",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-28",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-CL5-2027-07-D3-26",
+   "source": "EU",
+   "title": "Advanced Distribution Management Systems (ADSM) for more efficient and flexible distribution grids",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Enhanced reliability, resilience, controllability and efficiency of electricity distribution grids. Congestion in distribution grids is managed effectively; Distribution system operators (DSO) leverage modern digital solutions and employ improved systems to effectively manage their grids and improve interoperability with TSOs and other DSOs; Vendor-agnostic reference architectures, solutions and…",
+   "opens": "2027-08-04",
+   "deadline": "2027-12-01",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-26",
+   "tags": [
+    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -2888,86 +2862,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-CL5-2027-07-D3-25",
-   "source": "EU",
-   "title": "Advanced TSO control rooms to enhance grid observability, stability and resilience",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Enhanced reliability, resilience, and efficiency of electricity transmission grids. Grid congestion is managed efficiently; Enhanced observability of grids and improved forecasting of supply, demand, grid capacity availability, and flexibility; Transmission system operators (TSO) leverage modern digital solutions and employ improved systems to effectively manage their grids and improve interoper…",
-   "opens": "2027-08-04",
-   "deadline": "2027-12-01",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-25",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-07-D3-28",
-   "source": "EU",
-   "title": "Community of practice - Data-Driven Decision-Making in Energy",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Enhanced EU cooperation to generate knowledge sharing on data and analytics used for the planning and operation of European grids, and market integration; Better EU coordination with regard to planning and simulation tools to support the development of electricity grids and integration of RES are made available to the research, academia, grid operators, and key actors in the energy value chains;…",
-   "opens": "2027-08-04",
-   "deadline": "2027-12-01",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-28",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-07-D3-26",
-   "source": "EU",
-   "title": "Advanced Distribution Management Systems (ADSM) for more efficient and flexible distribution grids",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Enhanced reliability, resilience, controllability and efficiency of electricity distribution grids. Congestion in distribution grids is managed effectively; Distribution system operators (DSO) leverage modern digital solutions and employ improved systems to effectively manage their grids and improve interoperability with TSOs and other DSOs; Vendor-agnostic reference architectures, solutions and…",
-   "opens": "2027-08-04",
-   "deadline": "2027-12-01",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-26",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-07-D3-17",
-   "source": "EU",
-   "title": "PV based electrification of the economy: Designing & optimising PV systems supporting industrial electrification and promoting participation in electricity markets (EUPI-PV Partnership)",
-   "summary": "Expected Outcome: Large PV systems such as utility scale PV are evolving towards higher voltage architecture (&gt;=3kV) with the objective to minimize losses and improve system efficiency at lower costs. The intention is to integrate also storage into such (hybrid) PV systems offering flexibility. It is consequently essential to build a blueprint for the implementation of high voltage large PV systems and the development of Direct Current (DC) networks around strategic end users for high voltag…",
-   "opens": "2027-08-04",
-   "deadline": "2027-12-01",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-17",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-CL5-2027-07-D3-11",
-   "source": "EU",
-   "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
-   "summary": "Expected Outcome: For a renewables-based electricity system sufficient flexible and also in the long-run fully sustainable hydropower capacity is pivotal. Project results are expected to contribute to all of the following expected outcomes: Enhancing the capacities of the hydropower fleet to contribute with variable renewables base load to a secure and stable electricity system, including by modernising grid integration and hydropower fleet control. Increase technology leadership, competitivene…",
-   "opens": "2027-08-04",
-   "deadline": "2027-12-01",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-11",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
    "id": "EU:HORIZON-NEB-2027-01-REGEN-01",
    "source": "EU",
    "title": "Combining conventional and innovative construction materials, products and techniques for sustainable and beautiful buildings",
@@ -2981,6 +2875,22 @@
    "tags": [
     "Utsläpp",
     "Industriprocesser"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-NEB-2027-01-BUSINESS-01",
+   "source": "EU",
+   "title": "Mass customisation of offsite manufactured modular construction components to transform the existing built environment",
+   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Stakeholders involved in the construction [1] and renovation ecosystem adopt innovative solutions for the mass customisation of offsite manufactured modular construction components. Significantly reduced waste and environmental impacts (including air quality, noise and transportation) and enhanced local cultural heritage and/or aesthetics [2] of the built environment [1] compared to using con…",
+   "opens": "2027-05-05",
+   "deadline": "2027-12-01",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-01",
+   "tags": [
+    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -3011,22 +2921,6 @@
    "status": "forthcoming",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-PARTICIPATION-03",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-NEB-2027-01-BUSINESS-01",
-   "source": "EU",
-   "title": "Mass customisation of offsite manufactured modular construction components to transform the existing built environment",
-   "summary": "Expected Outcome: Project results are expected to contribute to all of the following expected outcomes: Stakeholders involved in the construction [1] and renovation ecosystem adopt innovative solutions for the mass customisation of offsite manufactured modular construction components. Significantly reduced waste and environmental impacts (including air quality, noise and transportation) and enhanced local cultural heritage and/or aesthetics [2] of the built environment [1] compared to using con…",
-   "opens": "2027-05-05",
-   "deadline": "2027-12-01",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-01",
    "tags": [
     "Energi"
    ],
