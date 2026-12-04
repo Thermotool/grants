@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-03T04:08:14.907Z",
+ "updatedAt": "2026-12-04T05:28:48.173Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-03T04:05:21.010Z"
+   "fetchedAt": "2026-12-04T05:26:34.270Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 10,
-   "fetchedAt": "2026-12-03T04:05:21.753Z"
+   "fetchedAt": "2026-12-04T05:26:35.432Z"
   },
   "EU": {
    "ok": true,
-   "count": 163,
-   "fetchedAt": "2026-12-03T04:08:04.742Z"
+   "count": 162,
+   "fetchedAt": "2026-12-04T05:28:38.799Z"
   }
  },
  "calls": [
@@ -79,23 +79,6 @@
    "url": "https://ecscollaborationtool.eu/",
    "tags": [
     "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-MISS-2025-CIT-SGA",
-   "source": "EU",
-   "title": "Specific Grant Agreement to the FPA to reinforce the operations of the Climate-Neutral and Smart Cities Mission Platform",
-   "summary": "ECT2 will expand the existing portfolio of whole-city transformation activities and interventions by focusing on implementation barriers shared by cities across the Mission. The core shift introduced in this call is a move away from broad, domain-based support towards a more focused model that organises action around clearly defined systemic barriers and bottlenecks . To this end, ECT2 is organised around six challenge areas which represent critical city-wide implementation barriers that curren…",
-   "opens": "2026-08-31",
-   "deadline": "2026-12-03",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2025-CIT-SGA",
-   "tags": [
-    "Energi",
-    "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
   },
