@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-04T05:28:48.173Z",
+ "updatedAt": "2026-12-07T15:58:14.629Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-04T05:26:34.270Z"
+   "fetchedAt": "2026-12-07T15:55:55.729Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 10,
-   "fetchedAt": "2026-12-04T05:26:35.432Z"
+   "fetchedAt": "2026-12-07T15:55:56.415Z"
   },
   "EU": {
    "ok": true,
-   "count": 162,
-   "fetchedAt": "2026-12-04T05:28:38.799Z"
+   "count": 171,
+   "fetchedAt": "2026-12-07T15:58:02.905Z"
   }
  },
  "calls": [
@@ -876,6 +876,90 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "source": "EU",
+   "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+   "summary": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "tags": [
+    "Vätgas"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "source": "EU",
+   "title": "Fixed Premium Auction for RFNBO hydrogen production",
+   "summary": "Fixed Premium Auction for RFNBO hydrogen production",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "tags": [
+    "Vätgas"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "source": "EU",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "tags": [
+    "Hög temperatur",
+    "Utsläpp",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "source": "EU",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "tags": [
+    "Utsläpp",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "source": "EU",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "tags": [
+    "Utsläpp",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
    "id": "EU:CERV-2026-CITIZENS-REM-HOLOCAUSTJEW",
    "source": "EU",
    "title": "Strengthening the remembrance of the Holocaust against Jewish people.",
@@ -1735,6 +1819,70 @@
     "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-NZT-GENERAL-LSP",
+   "source": "EU",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
+   "summary": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
+   "opens": "2026-12-04",
+   "deadline": "2027-04-22",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-NZT-PILOTS",
+   "source": "EU",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+   "summary": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+   "opens": "2026-12-04",
+   "deadline": "2027-04-22",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "source": "EU",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+   "summary": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+   "opens": "2026-12-04",
+   "deadline": "2027-04-22",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-NZT-CTM-CRM",
+   "source": "EU",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "summary": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "opens": "2026-12-04",
+   "deadline": "2027-04-22",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-CTM-CRM",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-07"
   },
   {
    "id": "EU:HORIZON-CL6-2027-03-GOVERNANCE-03",
