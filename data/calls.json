@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-07T15:58:14.629Z",
+ "updatedAt": "2026-12-08T15:48:18.452Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 4,
-   "fetchedAt": "2026-12-07T15:55:55.729Z"
+   "fetchedAt": "2026-12-08T15:45:58.416Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 10,
-   "fetchedAt": "2026-12-07T15:55:56.415Z"
+   "fetchedAt": "2026-12-08T15:45:59.342Z"
   },
   "EU": {
    "ok": true,
    "count": 171,
-   "fetchedAt": "2026-12-07T15:58:02.905Z"
+   "fetchedAt": "2026-12-08T15:48:09.601Z"
   }
  },
  "calls": [
@@ -628,22 +628,6 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-11",
-   "source": "EU",
-   "title": "Capacity Building in Higher Education: Caribbean",
-   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
-   "opens": "2026-12-03",
-   "deadline": "2027-02-09",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-27"
-  },
-  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-3",
    "source": "EU",
    "title": "Capacity Building in Higher Education: South Mediterranean",
@@ -660,16 +644,16 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-6",
+   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-11",
    "source": "EU",
-   "title": "Capacity Building in Higher Education: Central Asia",
+   "title": "Capacity Building in Higher Education: Caribbean",
    "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
    "opens": "2026-12-03",
    "deadline": "2027-02-09",
    "rolling": false,
    "status": "open",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-6",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
    "tags": [
     "Energi"
    ],
@@ -686,6 +670,22 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-6",
+   "source": "EU",
+   "title": "Capacity Building in Higher Education: Central Asia",
+   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
+   "opens": "2026-12-03",
+   "deadline": "2027-02-09",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-6",
    "tags": [
     "Energi"
    ],
@@ -876,6 +876,58 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "source": "EU",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "tags": [
+    "Utsläpp",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "source": "EU",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "tags": [
+    "Hög temperatur",
+    "Utsläpp",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "source": "EU",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "tags": [
+    "Utsläpp",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
    "id": "EU:INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
    "source": "EU",
    "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
@@ -904,58 +956,6 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
    "tags": [
     "Vätgas"
-   ],
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "EU:INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
-   "source": "EU",
-   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
-   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
-   "opens": "2026-12-04",
-   "deadline": "2027-02-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
-   "tags": [
-    "Hög temperatur",
-    "Utsläpp",
-    "Industriprocesser"
-   ],
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "EU:INNOVFUND-2026-AUC-HEAT-MEDTEMP",
-   "source": "EU",
-   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
-   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
-   "opens": "2026-12-04",
-   "deadline": "2027-02-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP",
-   "tags": [
-    "Utsläpp",
-    "Industriprocesser"
-   ],
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "EU:INNOVFUND-2026-AUC-HEAT-LOWTEMP",
-   "source": "EU",
-   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
-   "summary": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
-   "opens": "2026-12-04",
-   "deadline": "2027-02-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-LOWTEMP",
-   "tags": [
-    "Utsläpp",
-    "Industriprocesser"
    ],
    "firstSeen": "2026-12-07"
   },
@@ -1110,6 +1110,22 @@
    "firstSeen": "2026-11-05"
   },
   {
+   "id": "EU:HORIZON-WIDERA-2027-05-ERA-04",
+   "source": "EU",
+   "title": "Pillar III: Promoting public engagement in R&I and scientific literacy",
+   "summary": "Scope: This topic aims to promote the adoption of ERA policies and practices delivering innovative approaches for enhancing science-society links and promoting scientific literacy. Proposals should contribute to the impact “Increasing trust in science and alignment of R&amp;I with society’s needs, expectations and values”, thereby enhancing the democratic character and impact of science in the ERA. Applicants should select and clearly identify one area being addressed, choosing from the two are…",
+   "opens": "2026-12-08",
+   "deadline": "2027-03-11",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-WIDERA-2027-05-ERA-02",
    "source": "EU",
    "title": "Pillar II: Talent ecosystems for attractive early research careers",
@@ -1117,7 +1133,7 @@
    "opens": "2026-12-08",
    "deadline": "2027-03-11",
    "rolling": false,
-   "status": "forthcoming",
+   "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-02",
    "tags": [
@@ -1133,27 +1149,11 @@
    "opens": "2026-12-08",
    "deadline": "2027-03-11",
    "rolling": false,
-   "status": "forthcoming",
+   "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-05",
    "tags": [
     "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-WIDERA-2027-05-ERA-04",
-   "source": "EU",
-   "title": "Pillar III: Promoting public engagement in R&I and scientific literacy",
-   "summary": "Scope: This topic aims to promote the adoption of ERA policies and practices delivering innovative approaches for enhancing science-society links and promoting scientific literacy. Proposals should contribute to the impact “Increasing trust in science and alignment of R&amp;I with society’s needs, expectations and values”, thereby enhancing the democratic character and impact of science in the ERA. Applicants should select and clearly identify one area being addressed, choosing from the two are…",
-   "opens": "2026-12-08",
-   "deadline": "2027-03-11",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04",
-   "tags": [
-    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -1165,7 +1165,7 @@
    "opens": "2026-12-08",
    "deadline": "2027-03-11",
    "rolling": false,
-   "status": "forthcoming",
+   "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01",
    "tags": [
@@ -1821,6 +1821,22 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:INNOVFUND-2026-NZT-CTM-CRM",
+   "source": "EU",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "summary": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "opens": "2026-12-04",
+   "deadline": "2027-04-22",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-CTM-CRM",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
    "id": "EU:INNOVFUND-2026-NZT-GENERAL-LSP",
    "source": "EU",
    "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
@@ -1831,22 +1847,6 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP",
-   "tags": [
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "EU:INNOVFUND-2026-NZT-PILOTS",
-   "source": "EU",
-   "title": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
-   "summary": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
-   "opens": "2026-12-04",
-   "deadline": "2027-04-22",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS",
    "tags": [
     "Utsläpp"
    ],
@@ -1869,16 +1869,16 @@
    "firstSeen": "2026-12-07"
   },
   {
-   "id": "EU:INNOVFUND-2026-NZT-CTM-CRM",
+   "id": "EU:INNOVFUND-2026-NZT-PILOTS",
    "source": "EU",
-   "title": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
-   "summary": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+   "summary": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
    "opens": "2026-12-04",
    "deadline": "2027-04-22",
    "rolling": false,
    "status": "open",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-CTM-CRM",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS",
    "tags": [
     "Utsläpp"
    ],
