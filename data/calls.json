@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-08T15:48:18.452Z",
+ "updatedAt": "2026-12-09T18:13:42.853Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
-   "count": 4,
-   "fetchedAt": "2026-12-08T15:45:58.416Z"
+   "count": 2,
+   "fetchedAt": "2026-12-09T18:11:37.404Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 10,
-   "fetchedAt": "2026-12-08T15:45:59.342Z"
+   "fetchedAt": "2026-12-09T18:11:38.633Z"
   },
   "EU": {
    "ok": true,
    "count": 171,
-   "fetchedAt": "2026-12-08T15:48:09.601Z"
+   "fetchedAt": "2026-12-09T18:13:30.530Z"
   }
  },
  "calls": [
@@ -81,38 +81,6 @@
     "Energi"
    ],
    "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "Energimyndigheten:202100-5000:UT2026-00033",
-   "source": "Energimyndigheten",
-   "title": "VER 2026:2 Verifiering av innovationer med kund",
-   "summary": "Utlysningen riktar sig till projekt med en lösning som har potential att accelerera omställningen av energisystemet. Projektaktiviteterna ska utveckla och verifiera lösningen och tillsammans med en framtida kund föra lösningen närmare marknaden.",
-   "opens": "2026-10-27",
-   "deadline": "2026-12-08",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://www.energimyndigheten.se/utlysningar/",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-28"
-  },
-  {
-   "id": "Energimyndigheten:202100-5000:UT2026-00036",
-   "source": "Energimyndigheten",
-   "title": "KON 2026:2 Konceptutveckling av innovationer med affärsfokus",
-   "summary": "Utlysningen riktar sig till projekt med en lösning som har potential att kunna accelerera omställningen av energisystemet. Lösningen ska kunna uppvisa ett tydligt affärsfokus med goda förutsättningar att kunna kommersialiseras. Projektaktiviteterna ska leda till att lösningen vidareutvecklas och även att förutsättningarna för kommersialisering förbättras.",
-   "opens": "2026-10-27",
-   "deadline": "2026-12-08",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://www.energimyndigheten.se/utlysningar/",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-28"
   },
   {
    "id": "EU:LIFE-2025-CET-EUCF",
@@ -676,22 +644,6 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-6",
-   "source": "EU",
-   "title": "Capacity Building in Higher Education: Central Asia",
-   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
-   "opens": "2026-12-03",
-   "deadline": "2027-02-09",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-6",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-27"
-  },
-  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-9",
    "source": "EU",
    "title": "Capacity Building in Higher Education: Sub-Saharan Africa",
@@ -702,6 +654,22 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-9",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-6",
+   "source": "EU",
+   "title": "Capacity Building in Higher Education: Central Asia",
+   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
+   "opens": "2026-12-03",
+   "deadline": "2027-02-09",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-6",
    "tags": [
     "Energi"
    ],
