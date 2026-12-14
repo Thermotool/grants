@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-11T21:13:27.383Z",
+ "updatedAt": "2026-12-14T21:23:35.114Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-11T21:11:31.913Z"
+   "fetchedAt": "2026-12-14T21:21:42.983Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 10,
-   "fetchedAt": "2026-12-11T21:11:32.550Z"
+   "fetchedAt": "2026-12-14T21:21:43.736Z"
   },
   "EU": {
    "ok": true,
    "count": 171,
-   "fetchedAt": "2026-12-11T21:13:17.149Z"
+   "fetchedAt": "2026-12-14T21:23:25.277Z"
   }
  },
  "calls": [
@@ -1076,6 +1076,40 @@
     "Plasma"
    ],
    "firstSeen": "2026-11-05"
+  },
+  {
+   "id": "Vinnova:2026-04251",
+   "source": "Vinnova",
+   "title": "Innovationsprojekt i omställningslabb för framtidens livsmiljöer",
+   "summary": "ShiftSweden ställer om Sverige, fossilfritt och resursmedvetet, till attraktiva och tillgängliga livsmiljöer för alla. Utlysningen öppnar för projektförslag i nya omställningslabb samt befintliga omställningslabb inom samhällsbyggnad och mobilitet.",
+   "opens": "2026-12-14",
+   "deadline": "2027-03-08",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ansok.vinnova.se/utlysning/430b9f60-ad7f-4064-733f-08df59d47e2a?opencall=true",
+   "tags": [
+    "Energi",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "Vinnova:2026-04252",
+   "source": "Vinnova",
+   "title": "Labbsamordnare till omställningslabb för framtidens livsmiljöer",
+   "summary": "ShiftSweden ställer om Sverige, fossilfritt och resursmedvetet, till attraktiva och tillgängliga livsmiljöer för alla. Utlysningen öppnar för projektförslag för labbssamordning i ett av fem omställningslabb inom byggd miljö och mobilitet.",
+   "opens": "2026-12-14",
+   "deadline": "2027-03-08",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ansok.vinnova.se/utlysning/c9e7496d-35cf-44dc-733e-08df59d47e2a?opencall=true",
+   "tags": [
+    "Energi",
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-11-23"
   },
   {
    "id": "EU:HORIZON-WIDERA-2027-05-ERA-04",
@@ -3040,40 +3074,6 @@
     "Energi"
    ],
    "firstSeen": "2026-11-19"
-  },
-  {
-   "id": "Vinnova:2026-04251",
-   "source": "Vinnova",
-   "title": "Innovationsprojekt i omställningslabb för framtidens livsmiljöer",
-   "summary": "ShiftSweden ställer om Sverige, fossilfritt och resursmedvetet, till attraktiva och tillgängliga livsmiljöer för alla. Utlysningen öppnar för projektförslag i nya omställningslabb samt befintliga omställningslabb inom samhällsbyggnad och mobilitet.",
-   "opens": null,
-   "deadline": null,
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://www.vinnova.se/utlysningar/",
-   "tags": [
-    "Energi",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-11-19"
-  },
-  {
-   "id": "Vinnova:2026-04252",
-   "source": "Vinnova",
-   "title": "Labbsamordnare till omställningslabb för framtidens livsmiljöer",
-   "summary": "ShiftSweden ställer om Sverige, fossilfritt och resursmedvetet, till attraktiva och tillgängliga livsmiljöer för alla. Utlysningen öppnar för projektförslag för labbssamordning i ett av fem omställningslabb inom byggd miljö och mobilitet.",
-   "opens": null,
-   "deadline": null,
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://www.vinnova.se/utlysningar/",
-   "tags": [
-    "Energi",
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-11-23"
   }
  ]
 }
