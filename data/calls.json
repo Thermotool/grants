@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-16T00:38:56.008Z",
+ "updatedAt": "2026-12-16T15:33:43.835Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-16T00:36:55.588Z"
+   "fetchedAt": "2026-12-16T15:31:42.335Z"
   },
   "Vinnova": {
    "ok": true,
-   "count": 10,
-   "fetchedAt": "2026-12-16T00:36:56.303Z"
+   "count": 11,
+   "fetchedAt": "2026-12-16T15:31:43.203Z"
   },
   "EU": {
    "ok": true,
    "count": 171,
-   "fetchedAt": "2026-12-16T00:38:46.556Z"
+   "fetchedAt": "2026-12-16T15:33:31.570Z"
   }
  },
  "calls": [
@@ -3074,6 +3074,23 @@
     "Energi"
    ],
    "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "Vinnova:2026-04381",
+   "source": "Vinnova",
+   "title": "Planeringsbidrag inför internationell utlysning 2027",
+   "summary": "Planerar ni att söka finansiering för ett forsknings- och innovationsprojekt inom Horisont Europa eller en annan EU-finansierad internationell utlysning? Har ni en tydlig projektidé kan ni få stöd för att utveckla en konkurrenskraftig ansökan. Planeringsbidrag kan sökas för att förbereda en projektansökan inom Horisont Europa, inklusive Europeiska Innovationsrådet (EIC) och europeiska partnerskap, LIFE, Digital Europe Programme, EU:s innovationsfond och Research Fund for Coal and Steel. Inom Ho…",
+   "opens": null,
+   "deadline": null,
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://www.vinnova.se/utlysningar/",
+   "tags": [
+    "Biomassa & sameldning",
+    "Industriprocesser"
+   ],
+   "firstSeen": "2026-12-16"
   }
  ]
 }
