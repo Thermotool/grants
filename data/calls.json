@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-16T15:33:43.835Z",
+ "updatedAt": "2026-12-18T10:44:46.160Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-16T15:31:42.335Z"
+   "fetchedAt": "2026-12-18T10:42:22.080Z"
   },
   "Vinnova": {
    "ok": true,
-   "count": 11,
-   "fetchedAt": "2026-12-16T15:31:43.203Z"
+   "count": 13,
+   "fetchedAt": "2026-12-18T10:42:22.549Z"
   },
   "EU": {
    "ok": true,
-   "count": 171,
-   "fetchedAt": "2026-12-16T15:33:31.570Z"
+   "count": 185,
+   "fetchedAt": "2026-12-18T10:44:25.627Z"
   }
  },
  "calls": [
@@ -844,6 +844,38 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "source": "EU",
+   "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+   "summary": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "tags": [
+    "Vätgas"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "source": "EU",
+   "title": "Fixed Premium Auction for RFNBO hydrogen production",
+   "summary": "Fixed Premium Auction for RFNBO hydrogen production",
+   "opens": "2026-12-04",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "tags": [
+    "Vätgas"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
    "id": "EU:INNOVFUND-2026-AUC-HEAT-MEDTEMP",
    "source": "EU",
    "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
@@ -892,38 +924,6 @@
    "tags": [
     "Utsläpp",
     "Industriprocesser"
-   ],
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "EU:INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
-   "source": "EU",
-   "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
-   "summary": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
-   "opens": "2026-12-04",
-   "deadline": "2027-02-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
-   "tags": [
-    "Vätgas"
-   ],
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "EU:INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
-   "source": "EU",
-   "title": "Fixed Premium Auction for RFNBO hydrogen production",
-   "summary": "Fixed Premium Auction for RFNBO hydrogen production",
-   "opens": "2026-12-04",
-   "deadline": "2027-02-18",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
-   "tags": [
-    "Vätgas"
    ],
    "firstSeen": "2026-12-07"
   },
@@ -1823,20 +1823,229 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-04",
    "source": "EU",
-   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
-   "summary": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
-   "opens": "2026-12-04",
-   "deadline": "2027-04-22",
+   "title": "Electromagnetic Continuum innovations",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Improved coverage and spatial efficiency: Demonstration of programmable beam focusing, interference management, and spatial multiplexing, quantifying capacity and reliability gains under realistic blockage, mobility, and hardware constraints. Advanced integrated communication and sensing: Validation of near-field localisation, tracking, imaging, and mapping alongside communication, documenting p…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
    "rolling": false,
-   "status": "open",
+   "status": "forthcoming",
    "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-04",
    "tags": [
-    "Utsläpp"
+    "Energi"
    ],
-   "firstSeen": "2026-12-07"
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-D-02",
+   "source": "EU",
+   "title": "Smart Industry",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Deterministic networking (Ultra high reliability, TSN, AI-assisted scheduling). Demonstrated at scale in real industrial control loops (&gt;100 devices under challenging radio conditions), with sub-µs E2E clock synchronisation, bounded jitter, native multicast/publish-subscribe transport, and IEC/IEEE 60802 integration going beyond today’s largely optional and weakly implemented URLLC features.…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-02",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-D-04",
+   "source": "EU",
+   "title": "Telco AI Platform. A sovereign and vendor-agnostic European telco edge platform",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Validate a European vendor-agnostic Telco AI Platform for edge execution across multiple operators and heterogeneous hardware environments. Demonstrate hardware-agnostic deployment of AI workloads across major silicon ecosystems. Implement and test a telecom-grade execution layer with Enhanced Platform Awareness, ensuring predictable performance, low latency, strong isolation and efficient multi…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-04",
+   "tags": [
+    "Energi",
+    "Värme"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-D-06",
+   "source": "EU",
+   "title": "Quantum Safe Security Project",
+   "summary": "Expected Outcome: The key target of this project is to assess the impact of quantum-safe security technologies, in enabling trustworthy services for vertical sectors. Projects are expected to build upon and extend existing 5G Advanced and 6G platforms, integrating quantum-safe capabilities into trials and pilots. Project results are expected to contribute to all the following expected outcomes:: Evaluation and validation of PQC-enabled 5G/6G systems, including latency, throughput, scalability,…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-06",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-D-01",
+   "source": "EU",
+   "title": "Network-Native Media Services: Enabling Real-Time Immersive Communications in 6G",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: E2E architectures for high-fidelity and immersive media covering the full chain (capture → edge → delivery → interaction), including uplink AI/media delivery. Native edge–cloud integration with dynamic orchestration, scaling and adaptation across public and private localised networks and from small to large event sites, indoor and outdoor. Spatial awareness enablers, including spatial anchoring,…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-01",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-C-01",
+   "source": "EU",
+   "title": "Front End Module (FEM) for 6G – Phase 3",
+   "summary": "Expected Outcome: The results of the action are expected to provide a pre-industrial validation of FEM design, technologies and their integration that: Is based on OTA demonstration with an FR3 radio link that is representative of an operational system, including interference mitigation as appropriate. Covers the FR3 range and the complementary upper 6GHz band for European scenarios as per the recommendations of the Radio Spectrum Policy Group (RSPG). Demonstrates feasibility of an integrated c…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-01",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-01",
+   "source": "EU",
+   "title": "Future Networks and Services Flagship",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes. System-level reference architecture for future communication networks and service platforms, addressing architecture, functional splits, hardware-software co-design, and cross-layer optimisation, with particular emphasis on AI-native operation, energy efficiency, and service-driven network behaviour. The reference architecture should identify how future radio and cellular communication capabilit…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-01",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-07",
+   "source": "EU",
+   "title": "Security and Resilience by Design for Sovereign Next-Generation Connected Digital Fabrics",
+   "summary": "Expected Outcome: Actions are expected to contribute to several of the following outcomes: System-level secure and resilient architectures. Architectures that make security, trustworthiness and resilience intrinsic properties of the end-to-end digital dynamic fabric system, integrating prevention, detection, containment, continuity, graceful degradation, recovery and post-incident assurance across communication, computing, sensing and control multi-stakeholder domains, natively incorporating Cy…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-07",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-09",
+   "source": "EU",
+   "title": "EU-Taiwan Cooperation on architectures and technologies for AI enhanced RAN",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Assessment of reusability and validation of AI models and inferences enabling the flexible and optimized co-working of radio devices and network edge as a function of the target application. Validation of computing architecture design of AI and RAN for performance and efficiency optimization based on state-of-the-art hardware and software supplies, demonstrating measurable metrics for applicatio…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-09",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-08",
+   "source": "EU",
+   "title": "End-to-end AI-native Smart Networks and Services",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Demonstration of native integration of AI in cloud-native smart networks and services architectural workflows, including the integration of AI/ML lifecycle management in service lifecycle management workflows in potentially federated multi-stakeholder scenarios featuring decentralized network management. Validation of agentic AI architectures and techniques for autonomous network and Service Man…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-08",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-03",
+   "source": "EU",
+   "title": "Quantum Internet",
+   "summary": "Expected Outcome: Project results are expected to advance the state of the art in validated systems, subsystems and technologies addressing the following areas: Applications: support of innovative quantum-based applications beyond security. Systems: models, interfaces and technologies enabling wide area distribution of entanglements with high fidelity. It should include a quantum protocol stack (physical, link, network, session, services) and its interfaces with the classical stack, covering en…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-03",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-05",
+   "source": "EU",
+   "title": "Wireless Communications",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes. Improved RAN efficiency, adaptability and performance through AI-native lower-layer design and predictive network optimisation. Enhanced spectral efficiency, coverage, sharing and coexistence and energy performance across diverse 6G spectrum and deployment scenarios. Integrated communication, sensing and computing capabilities enabling smarter, context-aware and privacy-preserving RAN operation.…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-05",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-02",
+   "source": "EU",
+   "title": "Neuromorphic Communications",
+   "summary": "Expected Outcome: Project results are expected to contribute to the following expected outcomes covering validated concepts, models and subsystems progressing the state of the art and enabling: Distributed sensing: networks of event-based sensors with local feature extraction, anomaly detection, tracking and classification, transmitting only salient events, with a quantified reduction of data volume, communication overhead and energy; Communication links: waveforms, coding schemes and access pr…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
+   "source": "EU",
+   "title": "Optical Connectivity for Massive AI",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "EU:INNOVFUND-2026-NZT-GENERAL-LSP",
@@ -1849,6 +2058,22 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "EU:INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "source": "EU",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+   "summary": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+   "opens": "2026-12-04",
+   "deadline": "2027-04-22",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP",
    "tags": [
     "Utsläpp"
    ],
@@ -3091,6 +3316,38 @@
     "Industriprocesser"
    ],
    "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "Vinnova:2026-04394",
+   "source": "Vinnova",
+   "title": "Accelerera FFI systemdemonstratorer - 2027",
+   "summary": "Finansiering av fullskaliga systemdemonstratorer som påskyndar omställningen till fossilfria, säkra, jämlika och effektiva vägtransporter. Projekten ska ha en hög teknisk mognad och demonstration av lösningarna ska ske i verklig miljö. En bredd av aktörer med rådighet att påverka olika delar av systemet ska arbeta aktivt och gemensamt i projektet. Lösningarna ska vara skalbara och ha potential att implementeras brett inom några år. Samtliga systemperspektiv ska adresseras: -Beteende, kultur -Af…",
+   "opens": null,
+   "deadline": null,
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://www.vinnova.se/utlysningar/",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "Vinnova:2026-04395",
+   "source": "Vinnova",
+   "title": "Accelera FFI förberedelseprojekt - 2027",
+   "summary": "Finansiering av förberedelseprojekt till systemdemonstratorer som påskyndar omställningen till fossilfria, säkra, jämlika och effektiva vägtransporter. Lösningarna ska ha hög teknisk mognad och potential att implementeras och skalas upp inom några år. Samtliga fem systemperspektiv ska adresseras. Förberedelseprojekt syftar till att förbereda inför en systemdemonstrator. Vald samhällsutmaning bör redan ha utforskats i tidigare förstudie. Relevanta aktörer ska mobiliseras för att delta. Dessutom…",
+   "opens": null,
+   "deadline": null,
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://www.vinnova.se/utlysningar/",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-18"
   }
  ]
 }
