@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-18T10:44:46.160Z",
+ "updatedAt": "2026-12-19T10:15:46.964Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-18T10:42:22.080Z"
+   "fetchedAt": "2026-12-19T10:13:43.455Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-18T10:42:22.549Z"
+   "fetchedAt": "2026-12-19T10:13:44.095Z"
   },
   "EU": {
    "ok": true,
-   "count": 185,
-   "fetchedAt": "2026-12-18T10:44:25.627Z"
+   "count": 184,
+   "fetchedAt": "2026-12-19T10:15:36.737Z"
   }
  },
  "calls": [
@@ -580,22 +580,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
-   "source": "EU",
-   "title": "Capacity Building in Higher Education: Cross-Regional",
-   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
-   "opens": "2026-12-03",
-   "deadline": "2027-02-09",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-27"
-  },
-  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-3",
    "source": "EU",
    "title": "Capacity Building in Higher Education: South Mediterranean",
@@ -1110,6 +1094,22 @@
     "Utsläpp"
    ],
    "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "Vinnova:2026-04229",
+   "source": "Vinnova",
+   "title": "Impact Innovation SustainGov: Förberedelseprojekt för en reformerad offentlig sektor 2027 (1)",
+   "summary": "SustainGov finansierar förberedande projekt där offentlig sektor samarbetar för att identifiera nya arbetssätt inom fyra fokusområden; komplexa vårdbehov, inkluderande samhälle, livsmedelsförsörjning samt förnyad relation mellan invånare och offentlig sektor. Projekten ska analysera hur en mer proaktiv och systeminriktad offentlig sektor kan förbättra hälsa och välbefinnande för alla invånare, inom planetens gränser. Projekten ska föreslå ett konkret nästa steg. SustainGov är en del av satsning…",
+   "opens": "2027-01-14",
+   "deadline": "2027-03-10",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ansok.vinnova.se/utlysning/9e622fe6-356d-421f-d8f9-08df5cfe03d2?opencall=true",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-19"
   },
   {
    "id": "EU:HORIZON-WIDERA-2027-05-ERA-04",
@@ -1968,6 +1968,22 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
+   "source": "EU",
+   "title": "Optical Connectivity for Massive AI",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
    "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-08",
    "source": "EU",
    "title": "End-to-end AI-native Smart Networks and Services",
@@ -2026,22 +2042,6 @@
    "status": "forthcoming",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
-   "source": "EU",
-   "title": "Optical Connectivity for Massive AI",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
-   "opens": "2027-01-14",
-   "deadline": "2027-04-15",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
    "tags": [
     "Energi"
    ],
@@ -3283,22 +3283,6 @@
     "Energi"
    ],
    "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "Vinnova:2026-04229",
-   "source": "Vinnova",
-   "title": "Impact Innovation SustainGov: Förberedelseprojekt för en reformerad offentlig sektor 2027 (1)",
-   "summary": "SustainGov finansierar förberedande projekt där offentlig sektor samarbetar för att identifiera nya arbetssätt inom fyra fokusområden; komplexa vårdbehov, inkluderande samhälle, livsmedelsförsörjning samt förnyad relation mellan invånare och offentlig sektor. Projekten ska analysera hur en mer proaktiv och systeminriktad offentlig sektor kan förbättra hälsa och välbefinnande för alla invånare, inom planetens gränser. Projekten ska föreslå ett konkret nästa steg. SustainGov är en del av satsning…",
-   "opens": null,
-   "deadline": null,
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://www.vinnova.se/utlysningar/",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-19"
   },
   {
    "id": "Vinnova:2026-04381",
