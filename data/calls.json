@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-19T10:15:46.964Z",
+ "updatedAt": "2026-12-20T10:20:50.666Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-19T10:13:43.455Z"
+   "fetchedAt": "2026-12-20T10:18:07.453Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-19T10:13:44.095Z"
+   "fetchedAt": "2026-12-20T10:18:08.300Z"
   },
   "EU": {
    "ok": true,
-   "count": 184,
-   "fetchedAt": "2026-12-19T10:15:36.737Z"
+   "count": 185,
+   "fetchedAt": "2026-12-20T10:20:38.735Z"
   }
  },
  "calls": [
@@ -578,6 +578,22 @@
     "Energi"
    ],
    "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "source": "EU",
+   "title": "Capacity Building in Higher Education: Cross-Regional",
+   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
+   "opens": "2026-12-03",
+   "deadline": "2027-02-09",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-3",
@@ -1968,22 +1984,6 @@
    "firstSeen": "2026-12-18"
   },
   {
-   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
-   "source": "EU",
-   "title": "Optical Connectivity for Massive AI",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
-   "opens": "2027-01-14",
-   "deadline": "2027-04-15",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-12-18"
-  },
-  {
    "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-08",
    "source": "EU",
    "title": "End-to-end AI-native Smart Networks and Services",
@@ -2042,6 +2042,22 @@
    "status": "forthcoming",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
+   "source": "EU",
+   "title": "Optical Connectivity for Massive AI",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
    "tags": [
     "Energi"
    ],
