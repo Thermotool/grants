@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-20T10:20:50.666Z",
+ "updatedAt": "2026-12-21T12:11:13.115Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-20T10:18:07.453Z"
+   "fetchedAt": "2026-12-21T12:09:06.330Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-20T10:18:08.300Z"
+   "fetchedAt": "2026-12-21T12:09:06.853Z"
   },
   "EU": {
    "ok": true,
-   "count": 185,
-   "fetchedAt": "2026-12-20T10:20:38.735Z"
+   "count": 184,
+   "fetchedAt": "2026-12-21T12:11:03.769Z"
   }
  },
  "calls": [
@@ -3027,23 +3027,6 @@
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-03",
    "tags": [
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-MISS-2027-04-CIT-05",
-   "source": "EU",
-   "title": "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)",
-   "summary": "Expected Outcome: Projects are expected to contribute to the following outcomes: Public procurers stimulate from demand side the competitive development of market ready innovative solutions to reduce greenhouse gas and air pollutants emissions that can contribute to the transition of local communities towards climate neutrality, whilst strengthening EU open strategic autonomy [1] ; Public procurers leverage PCP to bring to the market innovative solutions in sectors relevant for climate change m…",
-   "opens": "2027-02-09",
-   "deadline": "2027-10-07",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-05",
-   "tags": [
-    "Energi",
     "Utsläpp"
    ],
    "firstSeen": "2026-10-27"
