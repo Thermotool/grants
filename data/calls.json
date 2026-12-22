@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-21T12:11:13.115Z",
+ "updatedAt": "2026-12-22T11:57:22.557Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-21T12:09:06.330Z"
+   "fetchedAt": "2026-12-22T11:54:55.494Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-21T12:09:06.853Z"
+   "fetchedAt": "2026-12-22T11:54:56.287Z"
   },
   "EU": {
    "ok": true,
    "count": 184,
-   "fetchedAt": "2026-12-21T12:11:03.769Z"
+   "fetchedAt": "2026-12-22T11:56:50.055Z"
   }
  },
  "calls": [
@@ -77,22 +77,6 @@
    "status": "open",
    "budget": null,
    "url": "https://ecscollaborationtool.eu/",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:LIFE-2025-CET-EUCF",
-   "source": "EU",
-   "title": "European City Facility",
-   "summary": "The investment concepts will represent an initial step towards fully-fledged business and financial plans and facilitate the subsequent mobilization of investments in energy efficiency and renewable energy. Maximum grant amount per investment concept (lump-sum) is 60.000 EUR.",
-   "opens": "2026-10-26",
-   "deadline": "2026-12-21",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2025-CET-EUCF",
    "tags": [
     "Energi"
    ],
@@ -580,6 +564,38 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-11",
+   "source": "EU",
+   "title": "Capacity Building in Higher Education: Caribbean",
+   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
+   "opens": "2026-12-03",
+   "deadline": "2027-02-09",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-9",
+   "source": "EU",
+   "title": "Capacity Building in Higher Education: Sub-Saharan Africa",
+   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
+   "opens": "2026-12-03",
+   "deadline": "2027-02-09",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-9",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-27"
+  },
+  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
    "source": "EU",
    "title": "Capacity Building in Higher Education: Cross-Regional",
@@ -612,22 +628,6 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-11",
-   "source": "EU",
-   "title": "Capacity Building in Higher Education: Caribbean",
-   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
-   "opens": "2026-12-03",
-   "deadline": "2027-02-09",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-27"
-  },
-  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-2",
    "source": "EU",
    "title": "Capacity Building in Higher Education: Neighbourhood East",
@@ -638,22 +638,6 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-9",
-   "source": "EU",
-   "title": "Capacity Building in Higher Education: Sub-Saharan Africa",
-   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the Sustainable Development Goals (SDGs) and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contribut…",
-   "opens": "2026-12-03",
-   "deadline": "2027-02-09",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-9",
    "tags": [
     "Energi"
    ],
@@ -713,6 +697,22 @@
    "firstSeen": "2026-10-27"
   },
   {
+   "id": "EU:HORIZON-BRIDGING-2027-01-10",
+   "source": "EU",
+   "title": "Autonomous Drive Ambition Cities (IA) - Apply AI",
+   "summary": "Expected Outcome: Development and demonstration of AI-enabled electric autonomous mobility services (level 4) in urban traffic, improving safety, sustainability, data sharing and commercial scalability across cities, through a large-scale demonstrator integrating 5 - 7 co-ordinated city pilots in 5 or more Member States or associated countries including at least one cross-border pilot between adjacent cities - to bring near-to-market autonomous driving technologies into real operations: Deliver…",
+   "opens": "2026-10-20",
+   "deadline": "2027-02-16",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-10",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
    "id": "EU:HORIZON-BRIDGING-2027-01-12",
    "source": "EU",
    "title": "Large-Scale piloting of next-generation AI-driven digital platforms for a more affordable, secure and sustainable European energy system (IA) - Apply AI",
@@ -727,22 +727,6 @@
     "Energi",
     "Utsläpp",
     "Industriprocesser"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-BRIDGING-2027-01-10",
-   "source": "EU",
-   "title": "Autonomous Drive Ambition Cities (IA) - Apply AI",
-   "summary": "Expected Outcome: Development and demonstration of AI-enabled electric autonomous mobility services (level 4) in urban traffic, improving safety, sustainability, data sharing and commercial scalability across cities, through a large-scale demonstrator integrating 5 - 7 co-ordinated city pilots in 5 or more Member States or associated countries including at least one cross-border pilot between adjacent cities - to bring near-to-market autonomous driving technologies into real operations: Deliver…",
-   "opens": "2026-10-20",
-   "deadline": "2027-02-16",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-10",
-   "tags": [
-    "Energi"
    ],
    "firstSeen": "2026-10-27"
   },
@@ -1206,6 +1190,23 @@
     "Utsläpp"
    ],
    "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "EU:SMP-COSME-2024-CLUSTER-01",
+   "source": "EU",
+   "title": "Joint Cluster Initiatives (EUROCLUSTERS) for Europe’s recovery",
+   "summary": "The MANUFACTergy FACTORY TRANSITION open call supports manufacturing SMEs in the furniture and construction sectors to implement innovation and adopt new processes and advanced technologies. The financial support is intended for the implementation of a project based on the DESIGN STUDY developed under FACTORY CHECK-IN , or on an equivalent document such as a recent energy audit, diagnosis or transition plan, prepared and signed by an external expert. The SME starts from the baseline and the opp…",
+   "opens": "2027-01-04",
+   "deadline": "2027-03-12",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/SMP-COSME-2024-CLUSTER-01",
+   "tags": [
+    "Energi",
+    "Värme"
+   ],
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "EU:HORIZON-CL4-2027-04-DIGITAL-EMERGING-06",
@@ -1984,6 +1985,22 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
+   "source": "EU",
+   "title": "Optical Connectivity for Massive AI",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
    "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-08",
    "source": "EU",
    "title": "End-to-end AI-native Smart Networks and Services",
@@ -2042,22 +2059,6 @@
    "status": "forthcoming",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
-   "source": "EU",
-   "title": "Optical Connectivity for Massive AI",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
-   "opens": "2027-01-14",
-   "deadline": "2027-04-15",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
    "tags": [
     "Energi"
    ],
@@ -2949,6 +2950,38 @@
    "firstSeen": "2026-11-28"
   },
   {
+   "id": "Vinnova:2026-04394",
+   "source": "Vinnova",
+   "title": "Accelerera FFI systemdemonstratorer - 2027",
+   "summary": "Finansiering av fullskaliga systemdemonstratorer som påskyndar omställningen till fossilfria, säkra, jämlika och effektiva vägtransporter. Projekten ska ha en hög teknisk mognad och demonstration av lösningarna ska ske i verklig miljö. En bredd av aktörer med rådighet att påverka olika delar av systemet ska arbeta aktivt och gemensamt i projektet. Lösningarna ska vara skalbara och ha potential att implementeras brett inom några år. Samtliga systemperspektiv ska adresseras: -Beteende, kultur -Af…",
+   "opens": "2027-01-20",
+   "deadline": "2027-09-28",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ansok.vinnova.se/utlysning/7efb3bde-e7cf-4a0c-d37e-08df5f36abc6?opencall=true",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "Vinnova:2026-04395",
+   "source": "Vinnova",
+   "title": "Accelera FFI förberedelseprojekt - 2027",
+   "summary": "Finansiering av förberedelseprojekt till systemdemonstratorer som påskyndar omställningen till fossilfria, säkra, jämlika och effektiva vägtransporter. Lösningarna ska ha hög teknisk mognad och potential att implementeras och skalas upp inom några år. Samtliga fem systemperspektiv ska adresseras. Förberedelseprojekt syftar till att förbereda inför en systemdemonstrator. Vald samhällsutmaning bör redan ha utforskats i tidigare förstudie. Relevanta aktörer ska mobiliseras för att delta. Dessutom…",
+   "opens": "2027-01-20",
+   "deadline": "2027-09-28",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ansok.vinnova.se/utlysning/a2163282-77f6-4ca6-d37d-08df5f36abc6?opencall=true",
+   "tags": [
+    "Utsläpp"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
    "id": "EU:HORIZON-CL5-2027-06-D6-04",
    "source": "EU",
    "title": "Holistic solutions for CCAM integration in critical scenarios (CCAM Partnership)",
@@ -3299,38 +3332,6 @@
     "Industriprocesser"
    ],
    "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "Vinnova:2026-04394",
-   "source": "Vinnova",
-   "title": "Accelerera FFI systemdemonstratorer - 2027",
-   "summary": "Finansiering av fullskaliga systemdemonstratorer som påskyndar omställningen till fossilfria, säkra, jämlika och effektiva vägtransporter. Projekten ska ha en hög teknisk mognad och demonstration av lösningarna ska ske i verklig miljö. En bredd av aktörer med rådighet att påverka olika delar av systemet ska arbeta aktivt och gemensamt i projektet. Lösningarna ska vara skalbara och ha potential att implementeras brett inom några år. Samtliga systemperspektiv ska adresseras: -Beteende, kultur -Af…",
-   "opens": null,
-   "deadline": null,
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://www.vinnova.se/utlysningar/",
-   "tags": [
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "Vinnova:2026-04395",
-   "source": "Vinnova",
-   "title": "Accelera FFI förberedelseprojekt - 2027",
-   "summary": "Finansiering av förberedelseprojekt till systemdemonstratorer som påskyndar omställningen till fossilfria, säkra, jämlika och effektiva vägtransporter. Lösningarna ska ha hög teknisk mognad och potential att implementeras och skalas upp inom några år. Samtliga fem systemperspektiv ska adresseras. Förberedelseprojekt syftar till att förbereda inför en systemdemonstrator. Vald samhällsutmaning bör redan ha utforskats i tidigare förstudie. Relevanta aktörer ska mobiliseras för att delta. Dessutom…",
-   "opens": null,
-   "deadline": null,
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://www.vinnova.se/utlysningar/",
-   "tags": [
-    "Utsläpp"
-   ],
-   "firstSeen": "2026-12-18"
   }
  ]
 }
