@@ -1,20 +1,22 @@
 {
- "updatedAt": "2026-12-24T11:50:46.833Z",
+ "updatedAt": "2026-12-25T11:51:48.397Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-24T11:48:21.947Z"
+   "fetchedAt": "2026-12-25T11:42:08.498Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-24T11:48:22.859Z"
+   "fetchedAt": "2026-12-25T11:42:09.205Z"
   },
   "EU": {
-   "ok": true,
+   "ok": false,
    "count": 184,
-   "fetchedAt": "2026-12-24T11:50:32.021Z"
+   "error": "terminated",
+   "fetchedAt": "2026-12-25T11:43:51.309Z",
+   "lastGood": "2026-12-24T11:50:32.021Z"
   }
  },
  "calls": [
