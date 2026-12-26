@@ -1,21 +1,21 @@
 {
- "updatedAt": "2026-12-25T11:51:48.397Z",
+ "updatedAt": "2026-12-26T11:13:48.530Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-25T11:42:08.498Z"
+   "fetchedAt": "2026-12-26T11:11:27.622Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-25T11:42:09.205Z"
+   "fetchedAt": "2026-12-26T11:11:28.316Z"
   },
   "EU": {
    "ok": false,
    "count": 184,
-   "error": "terminated",
-   "fetchedAt": "2026-12-25T11:43:51.309Z",
+   "error": "HTTP 504 för https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=100&pageNumber=1",
+   "fetchedAt": "2026-12-26T11:13:17.965Z",
    "lastGood": "2026-12-24T11:50:32.021Z"
   }
  },
