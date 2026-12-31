@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-30T12:08:30.683Z",
+ "updatedAt": "2026-12-31T12:37:48.995Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
    "count": 2,
-   "fetchedAt": "2026-12-30T12:06:08.669Z"
+   "fetchedAt": "2026-12-31T12:35:38.015Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-30T12:06:09.386Z"
+   "fetchedAt": "2026-12-31T12:35:38.871Z"
   },
   "EU": {
    "ok": true,
    "count": 184,
-   "fetchedAt": "2026-12-30T12:08:20.868Z"
+   "fetchedAt": "2026-12-31T12:37:37.415Z"
   }
  },
  "calls": [
@@ -580,6 +580,22 @@
    "firstSeen": "2026-11-27"
   },
   {
+   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-2",
+   "source": "EU",
+   "title": "Capacity Building in Higher Education: Neighbourhood East",
+   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the SDGs and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contributes to broader EU external policy…",
+   "opens": "2026-12-03",
+   "deadline": "2027-02-09",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-27"
+  },
+  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-9",
    "source": "EU",
    "title": "Capacity Building in Higher Education: Sub-Saharan Africa",
@@ -622,22 +638,6 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-3",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-2",
-   "source": "EU",
-   "title": "Capacity Building in Higher Education: Neighbourhood East",
-   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the SDGs and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contributes to broader EU external policy…",
-   "opens": "2026-12-03",
-   "deadline": "2027-02-09",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2",
    "tags": [
     "Energi"
    ],
