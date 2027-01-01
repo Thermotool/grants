@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-31T12:37:48.995Z",
+ "updatedAt": "2027-01-01T13:04:32.100Z",
  "sources": {
   "Energimyndigheten": {
    "ok": true,
-   "count": 2,
-   "fetchedAt": "2026-12-31T12:35:38.015Z"
+   "count": 1,
+   "fetchedAt": "2027-01-01T13:02:35.374Z"
   },
   "Vinnova": {
    "ok": true,
    "count": 13,
-   "fetchedAt": "2026-12-31T12:35:38.871Z"
+   "fetchedAt": "2027-01-01T13:02:36.050Z"
   },
   "EU": {
    "ok": true,
-   "count": 184,
-   "fetchedAt": "2026-12-31T12:37:37.415Z"
+   "count": 183,
+   "fetchedAt": "2027-01-01T13:04:23.842Z"
   }
  },
  "calls": [
@@ -81,39 +81,6 @@
     "Energi"
    ],
    "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "Energimyndigheten:202100-5000:UT2024-00028",
-   "source": "Energimyndigheten",
-   "title": "The Nordic Energy Systems Programme - NESP",
-   "summary": "Nordisk Energiforskning",
-   "opens": "2025-01-01",
-   "deadline": "2026-12-31",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://www.energimyndigheten.se/utlysningar/",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "id": "EU:HORIZON-JU-CBE-2024-CSA-01",
-   "source": "EU",
-   "title": "New forms of cooperation in agriculture and the forest-based sector",
-   "summary": "BIOECONOMY GIANTS will fund four 7-month pilots to scale up and pilot high-value bio-based products from secondary or underutilised agricultural, agri-food and forestry biomass. Proposed solutions must already be at TRL 6–8, with their current maturity justified and expected progress described. Projects must actively involve primary producers, strengthen cooperative business models and demonstrate circularity and market potential. Standalone bioenergy and biofuel projects are excluded.",
-   "opens": "2026-11-01",
-   "deadline": "2026-12-31",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CBE-2024-CSA-01",
-   "tags": [
-    "Bränslen",
-    "Biomassa & sameldning"
-   ],
-   "firstSeen": "2026-10-30"
   },
   {
    "id": "EU:HORIZON-EIE-2027-02-CONNECT-01",
@@ -580,22 +547,6 @@
    "firstSeen": "2026-11-27"
   },
   {
-   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-2",
-   "source": "EU",
-   "title": "Capacity Building in Higher Education: Neighbourhood East",
-   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the SDGs and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contributes to broader EU external policy…",
-   "opens": "2026-12-03",
-   "deadline": "2027-02-09",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-11-27"
-  },
-  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-9",
    "source": "EU",
    "title": "Capacity Building in Higher Education: Sub-Saharan Africa",
@@ -644,6 +595,22 @@
    "firstSeen": "2026-11-27"
   },
   {
+   "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-2",
+   "source": "EU",
+   "title": "Capacity Building in Higher Education: Neighbourhood East",
+   "summary": "Objective: CBHE funds international higher-education partnerships that strengthen universities and systems in eligible third countries not associated to the Programme. Aligned with the SDGs and the Paris Agreement, it supports quality, modernisation, and responsiveness in higher education to address socio-economic recovery and global challenges. The action is expected to contribute to the 5 call priorities pre-defined by the European Commission. It also contributes to broader EU external policy…",
+   "opens": "2026-12-03",
+   "deadline": "2027-02-09",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-11-27"
+  },
+  {
    "id": "EU:ERASMUS-EDU-2027-CBHE-REGION-6",
    "source": "EU",
    "title": "Capacity Building in Higher Education: Central Asia",
@@ -681,22 +648,6 @@
    "firstSeen": "2026-10-27"
   },
   {
-   "id": "EU:HORIZON-BRIDGING-2027-01-13",
-   "source": "EU",
-   "title": "EU Frontier AI Initiative: Advanced Scaling Frameworks for High-Performance AI Models (RIA) - Apply AI",
-   "summary": "Expected Outcome: This topic aims to advance the scientific and technical foundations for the scaling of AI models, enhancing the performance of training and inference processes and providing European AI labs with the methodologies required to compete at the global frontier. Project results are expected to contribute to some of the following outcomes: Establishment of robust scaling laws and predictive frameworks that allow for the reliable estimation of model performance before large-scale com…",
-   "opens": "2026-10-20",
-   "deadline": "2027-02-16",
-   "rolling": false,
-   "status": "open",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-13",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-10-27"
-  },
-  {
    "id": "EU:HORIZON-BRIDGING-2027-01-10",
    "source": "EU",
    "title": "Autonomous Drive Ambition Cities (IA) - Apply AI",
@@ -707,6 +658,22 @@
    "status": "open",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-10",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "EU:HORIZON-BRIDGING-2027-01-13",
+   "source": "EU",
+   "title": "EU Frontier AI Initiative: Advanced Scaling Frameworks for High-Performance AI Models (RIA) - Apply AI",
+   "summary": "Expected Outcome: This topic aims to advance the scientific and technical foundations for the scaling of AI models, enhancing the performance of training and inference processes and providing European AI labs with the methodologies required to compete at the global frontier. Project results are expected to contribute to some of the following outcomes: Establishment of robust scaling laws and predictive frameworks that allow for the reliable estimation of model performance before large-scale com…",
+   "opens": "2026-10-20",
+   "deadline": "2027-02-16",
+   "rolling": false,
+   "status": "open",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-13",
    "tags": [
     "Energi"
    ],
@@ -1985,22 +1952,6 @@
    "firstSeen": "2026-12-18"
   },
   {
-   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
-   "source": "EU",
-   "title": "Optical Connectivity for Massive AI",
-   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
-   "opens": "2027-01-14",
-   "deadline": "2027-04-15",
-   "rolling": false,
-   "status": "forthcoming",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
-   "tags": [
-    "Energi"
-   ],
-   "firstSeen": "2026-12-18"
-  },
-  {
    "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-08",
    "source": "EU",
    "title": "End-to-end AI-native Smart Networks and Services",
@@ -2059,6 +2010,22 @@
    "status": "forthcoming",
    "budget": null,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02",
+   "tags": [
+    "Energi"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "EU:HORIZON-JU-SNS-2027-STREAM-B-06",
+   "source": "EU",
+   "title": "Optical Connectivity for Massive AI",
+   "summary": "Expected Outcome: Project results are expected to contribute to all the following expected outcomes: Novel use of high-speed (up to ultra-wideband), highly integrated electro-optical components, including optical switching and interconnects, to meet the performance demands of AI driven applications including data centre connectivity and/or interconnects including optical access/xhaul for 6G. Exploration of multiband and multifibre optical transmission and switching, including hollow-core fibre…",
+   "opens": "2027-01-14",
+   "deadline": "2027-04-15",
+   "rolling": false,
+   "status": "forthcoming",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
    "tags": [
     "Energi"
    ],
